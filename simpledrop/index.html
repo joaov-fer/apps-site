@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SimpleDrop · Seus arquivos a uma borda de distância</title>
+  <meta name="description" content="Uma bandeja na borda da tela para guardar arquivos, imagens, textos e links enquanto você trabalha. Para Mac e Windows.">
+  <meta property="og:title" content="SimpleDrop">
+  <meta property="og:description" content="Seus arquivos a uma borda de distância. Para Mac e Windows.">
+  <meta property="og:image" content="media/share.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="../assets/simpledrop-icon.png">
+  <link rel="apple-touch-icon" href="../assets/simpledrop-icon.png">
+  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="product.css">
+</head>
+<body class="dark">
+  <nav class="pill-nav">
+    <a class="pill-brand" href="#topo"><img src="../assets/simpledrop-icon.png" alt="">SimpleDrop</a>
+    <div class="pill-links">
+      <a href="#recursos">Recursos</a>
+      <a href="#video">Vídeo</a>
+      <a href="#preco">Preço</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="../">Outros apps</a>
+    </div>
+    <button class="pill-buy" type="button">Comprar</button>
+  </nav>
+
+  <header id="topo" class="product-hero">
+    <p class="badge reveal"><img src="../assets/simpledrop-icon.png" alt="">Para Mac e Windows</p>
+    <h1 class="reveal">Seus arquivos a uma<br><span class="glow">borda de distância.</span></h1>
+    <p class="hero-lead reveal">Arraste qualquer coisa até a borda da tela. Ela fica guardada ali até você precisar, em qualquer app.</p>
+    <div class="hero-actions reveal">
+      <button class="button" type="button">Comprar · US$ 14</button>
+      <button class="button quiet" type="button">Baixar teste grátis</button>
+    </div>
+    <p class="fine reveal">Pagamento único · macOS 12 ou posterior · Windows 10 ou 11</p>
+  </header>
+
+  <section class="desk-stage reveal" aria-label="Demonstração interativa">
+    <p id="demo-hint" class="demo-hint">Experimente aqui: arraste um arquivo até a borda direita<span aria-hidden="true">↘</span></p>
+    <div id="desk" class="desk">
+      <div class="menubar">
+        <span class="menubar-left"><b>Finder</b><span>Arquivo</span><span>Editar</span><span>Visualizar</span><span>Janela</span></span>
+        <span id="desk-clock" class="menubar-clock"></span>
+      </div>
+      <div class="desk-files"></div>
+      <div id="demo-handle" class="demo-handle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg></div>
+      <aside id="demo-shelf" class="demo-shelf" aria-label="Bandeja do SimpleDrop">
+        <header class="demo-shelf-head"><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>SimpleDrop</header>
+        <div class="demo-tabs"><span class="demo-tab">Geral</span></div>
+        <p class="demo-section">Arquivos</p>
+        <ul id="demo-list" class="demo-list"></ul>
+        <p id="demo-empty" class="demo-empty">Solte aqui</p>
+        <footer class="demo-shelf-foot"><span>Limpar</span><span>Arrastar tudo <b id="demo-count">0</b></span></footer>
+      </aside>
+      <div id="demo-cursor" class="demo-cursor" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M5 3l14 8.2-6.2 1.3L10 19z"/></svg>
+        <img alt="">
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Em números">
+    <div class="stat stat-wide reveal">
+      <span class="stat-number">10</span>
+      <span class="stat-label">ações rápidas</span>
+      <p>Pré-visualizar, abrir, renomear, comprimir em ZIP, converter para JPG ou PNG, reduzir pela metade, copiar o caminho e mais.</p>
+    </div>
+    <div class="stat reveal">
+      <span class="stat-number">31</span>
+      <span class="stat-label">ícones e 8 cores</span>
+      <p>Para deixar cada espaço com a sua cara.</p>
+      <div class="swatches" aria-hidden="true"><i style="--c:#ffc53d"></i><i style="--c:#4f7dff"></i><i style="--c:#34c759"></i><i style="--c:#ff6fb5"></i><i style="--c:#ff9f43"></i><i style="--c:#a78bfa"></i><i style="--c:#2dd4bf"></i><i style="--c:#ff5a5f"></i></div>
+    </div>
+    <div class="stat reveal">
+      <span class="stat-number">5</span>
+      <span class="stat-label">idiomas</span>
+      <p>Português, inglês, espanhol, francês e alemão.</p>
+    </div>
+    <div class="stat reveal">
+      <span class="stat-number">0</span>
+      <span class="stat-label">dados coletados</span>
+      <p>Nada sai do seu computador.</p>
+    </div>
+    <div class="stat reveal">
+      <span class="stat-number">2</span>
+      <span class="stat-label">sistemas</span>
+      <p>Mac e Windows, com o mesmo visual.</p>
+    </div>
+  </section>
+
+  <section id="recursos" class="feature">
+    <div class="feature-copy reveal">
+      <p class="feature-kicker">Ações rápidas</p>
+      <h2>Resolva sem abrir outro app.</h2>
+      <p>Comprima, converta, reduza e renomeie direto na bandeja. Aperte espaço para pré-visualizar, como no Finder.</p>
+    </div>
+    <div class="screen-edge reveal"><img src="media/pt-actions.webp" alt="Menu de ações do SimpleDrop com pré-visualizar, comprimir em ZIP e converter para JPG ou PNG" loading="lazy"></div>
+  </section>
+
+  <section class="feature flip">
+    <div class="feature-copy reveal">
+      <p class="feature-kicker">Espaços</p>
+      <h2>Um espaço para cada projeto.</h2>
+      <p>Separe trabalho, fotos e o resto. Cada espaço tem a própria cor, o próprio ícone e os próprios arquivos.</p>
+    </div>
+    <div class="screen-edge reveal"><img src="media/pt-spaces.webp" alt="Escolha de cor e ícone de um espaço chamado Trabalho" loading="lazy"></div>
+  </section>
+
+  <section class="feature feature-wide">
+    <div class="feature-copy reveal">
+      <p class="feature-kicker">Pastas</p>
+      <h2>Todas as pastas, ali do lado.</h2>
+      <p>Navegue, busque e arraste direto para o email. Solte em qualquer ponto da pasta aberta para mover o arquivo para lá.</p>
+    </div>
+    <div class="screen-edge wide reveal"><img src="media/pt-browse.webp" alt="O SimpleDrop mostrando a pasta Downloads com busca e atalhos para Mesa, Documentos e Início" loading="lazy"></div>
+  </section>
+
+  <section class="also">
+    <h2 class="section-title reveal">E guarda mais do que arquivos.</h2>
+    <div class="also-grid">
+      <article class="also-card reveal">
+        <span class="also-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="M4 17l5-4.5 4 3.5 3-2.5 4 3.5"/></svg></span>
+        <h3>Imagens do navegador</h3>
+        <p>Arraste uma foto de qualquer site e ela vira um arquivo na bandeja.</p>
+      </article>
+      <article class="also-card reveal">
+        <span class="also-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h9"/></svg></span>
+        <h3>Textos e links</h3>
+        <p>Trechos de texto e links ficam guardados e saem com um arrasto.</p>
+      </article>
+      <article class="also-card reveal">
+        <span class="also-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span>
+        <h3>Busca</h3>
+        <p>Procure pelo nome do arquivo ou pelo conteúdo dos textos guardados.</p>
+      </article>
+      <article class="also-card reveal">
+        <span class="also-glyph" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h11m0 0l-4-4m4 4l-4 4M20 5v14"/></svg></span>
+        <h3>Qualquer borda</h3>
+        <p>Esquerda, direita ou topo. A bandeja segue você entre monitores.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="video" class="video-stage">
+    <h2 class="section-title center reveal">Veja em 30 segundos.</h2>
+    <video class="reveal" src="media/demo.mp4" poster="media/demo-poster.jpg" muted loop playsinline controls preload="metadata"></video>
+  </section>
+
+  <section id="privacidade" class="privacy reveal">
+    <div class="lock" aria-hidden="true"></div>
+    <h2>Seus arquivos não saem<br>do seu computador.</h2>
+    <p>Sem conta, sem nuvem, sem coleta de dados. A bandeja só guarda um atalho para o arquivo original, e remover um item nunca apaga nada.</p>
+    <a class="link-more" href="https://joaov-fer.github.io/simpledrop-site/privacy.html">Política de privacidade</a>
+  </section>
+
+  <section id="preco" class="pricing">
+    <h2 class="section-title center reveal">Pague uma vez. É seu.</h2>
+    <div class="price-card reveal">
+      <p class="price-tag">Vitalício</p>
+      <p class="price"><span>US$</span>14</p>
+      <p class="price-note">pagamento único</p>
+      <ul>
+        <li>Todos os recursos</li>
+        <li>Mac e Windows</li>
+        <li>Sem assinatura e sem conta</li>
+        <li>Atualizações da versão 1</li>
+        <li>Suporte de quem faz o app</li>
+      </ul>
+      <button class="button full" type="button">Comprar o SimpleDrop</button>
+      <button class="button quiet full" type="button">Baixar teste grátis</button>
+    </div>
+  </section>
+
+  <section id="duvidas" class="faq">
+    <h2 class="section-title center reveal">Perguntas frequentes.</h2>
+    <details class="reveal">
+      <summary>Como abro a bandeja?</summary>
+      <p>Leve o mouse até a alça fina na borda da tela, ou comece a arrastar um arquivo e solte na alça.</p>
+    </details>
+    <details class="reveal">
+      <summary>Meus arquivos são movidos ou copiados?</summary>
+      <p>Nenhum dos dois. A bandeja guarda só uma referência ao arquivo, e remover um item nunca apaga o original. No modo pastas, soltar um arquivo numa pasta move o arquivo para lá; segure Option (ou Alt) para copiar.</p>
+    </details>
+    <details class="reveal">
+      <summary>Posso mudar a borda e as opções?</summary>
+      <p>Sim. Pelo ícone na barra de menus você escolhe a borda esquerda, direita ou superior, liga ou desliga a guarda do que copiar e define quando limpar itens antigos.</p>
+    </details>
+    <details class="reveal">
+      <summary>Funciona com vários monitores?</summary>
+      <p>Sim. A bandeja aparece no monitor onde está o mouse.</p>
+    </details>
+    <details class="reveal">
+      <summary>O SimpleDrop envia algum dado?</summary>
+      <p>Não. Ele não tem conta, não usa nuvem e não coleta dados. Tudo fica no seu computador.</p>
+    </details>
+    <details class="reveal">
+      <summary>Preciso de ajuda. Onde peço?</summary>
+      <p>Na <a class="inline-link" href="https://joaov-fer.github.io/simpledrop-site/">página de suporte</a>. Conte a versão do sistema e o que aconteceu.</p>
+    </details>
+  </section>
+
+  <section class="get">
+    <img class="get-icon reveal" src="../assets/simpledrop-icon.png" alt="">
+    <h2 class="reveal">Deixe a borda trabalhar por você.</h2>
+    <div class="hero-actions reveal">
+      <button class="button" type="button">Comprar · US$ 14</button>
+      <button class="button quiet" type="button">Baixar teste grátis</button>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <span>© 2026 João Fontes</span>
+      <a href="../">Todos os apps</a>
+      <a href="https://joaov-fer.github.io/simpledrop-site/privacy.html">Privacidade</a>
+      <a href="https://joaov-fer.github.io/simpledrop-site/">Suporte</a>
+    </div>
+  </footer>
+
+  <script src="../assets/reveal.js"></script>
+  <script src="../assets/thumbs.js"></script>
+  <script src="demo.js"></script>
+</body>
+</html>

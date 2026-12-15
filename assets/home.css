@@ -1,0 +1,128 @@
+.home-hero {
+  text-align: center;
+  padding: 130px 22px 80px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.home-hero h1 {
+  margin: 0;
+  font-size: clamp(48px, 8vw, 96px);
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  font-weight: 700;
+  background: linear-gradient(120deg, #1d1d1f 30%, #7a4cff 65%, #ff8a3d 90%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.lead {
+  max-width: 620px;
+  margin: 24px auto 0;
+  font-size: clamp(19px, 2.2vw, 24px);
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+.tile {
+  margin: 12px;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.tile-simpledrop {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  min-height: 620px;
+  background:
+    radial-gradient(600px 500px at 90% 10%, rgba(138, 123, 255, 0.35), transparent 70%),
+    radial-gradient(500px 400px at 60% 100%, rgba(255, 138, 92, 0.2), transparent 70%),
+    #000;
+}
+
+.tile-copy {
+  padding: 64px 56px;
+}
+
+.tile-icon {
+  width: 88px;
+  height: 88px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+}
+
+.tile-kicker {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.tile h2 {
+  margin: 0;
+  font-size: clamp(40px, 5vw, 64px);
+  letter-spacing: -0.03em;
+}
+
+.tile-tagline {
+  margin: 8px 0 32px;
+  font-size: clamp(21px, 2.4vw, 28px);
+  color: var(--night-soft);
+}
+
+.tile-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.tile-visual {
+  align-self: stretch;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 40px 0;
+  box-shadow: inset -3px 0 0 rgba(255, 255, 255, 0.14);
+}
+
+.tile-visual img {
+  width: min(100%, 420px);
+}
+
+.more-soon {
+  margin: 0;
+  padding: 90px 22px 110px;
+  text-align: center;
+  font-size: 21px;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 800px) {
+  .tile-simpledrop {
+    grid-template-columns: 1fr;
+  }
+
+  .tile-copy {
+    padding: 48px 28px 8px;
+    text-align: center;
+  }
+
+  .tile-links {
+    justify-content: center;
+  }
+
+  .tile-icon {
+    margin-inline: auto;
+  }
+
+  .tile-visual {
+    padding: 24px 0 40px 40px;
+  }
+}
