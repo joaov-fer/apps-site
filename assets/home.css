@@ -16,10 +16,7 @@
   line-height: 1.02;
   letter-spacing: -0.035em;
   font-weight: 700;
-  background: linear-gradient(120deg, #1d1d1f 30%, #7a4cff 65%, #ff8a3d 90%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--ink);
 }
 
 .lead {
@@ -42,8 +39,7 @@
   align-items: center;
   min-height: 620px;
   background:
-    radial-gradient(600px 500px at 90% 10%, rgba(138, 123, 255, 0.35), transparent 70%),
-    radial-gradient(500px 400px at 60% 100%, rgba(255, 138, 92, 0.2), transparent 70%),
+    radial-gradient(600px 500px at 90% 10%, rgba(255, 197, 61, 0.22), transparent 70%),
     #000;
 }
 
@@ -125,4 +121,8 @@
   .tile-visual {
     padding: 24px 0 40px 40px;
   }
+}
+
+.home-hero .soft {
+  color: #86868b;
 }
