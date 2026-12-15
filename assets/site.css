@@ -98,14 +98,15 @@ a {
   display: inline-block;
   padding: 11px 22px;
   border-radius: 980px;
-  background: var(--link);
+  background: #1d1d1f;
   color: #fff;
   font-size: 17px;
+  font-weight: 600;
   transition: background 0.2s;
 }
 
 .button:hover {
-  background: #0077ed;
+  background: #000;
 }
 
 .button.quiet {

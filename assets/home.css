@@ -39,8 +39,8 @@
   align-items: center;
   min-height: 620px;
   background:
-    radial-gradient(600px 500px at 90% 10%, rgba(255, 197, 61, 0.22), transparent 70%),
-    #000;
+    radial-gradient(600px 500px at 95% 5%, rgba(255, 197, 61, 0.35), transparent 70%),
+    #f5f5f7;
 }
 
 .tile-copy {
@@ -58,7 +58,7 @@
   margin: 0 0 4px;
   font-size: 15px;
   font-weight: 600;
-  color: var(--accent);
+  color: #a86300;
 }
 
 .tile h2 {
@@ -70,7 +70,7 @@
 .tile-tagline {
   margin: 8px 0 32px;
   font-size: clamp(21px, 2.4vw, 28px);
-  color: var(--night-soft);
+  color: var(--ink-soft);
 }
 
 .tile-links {
@@ -85,7 +85,7 @@
   justify-content: flex-end;
   align-items: center;
   padding: 40px 0;
-  box-shadow: inset -3px 0 0 rgba(255, 255, 255, 0.14);
+  box-shadow: inset -3px 0 0 rgba(0, 0, 0, 0.12);
 }
 
 .tile-visual img {
