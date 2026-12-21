@@ -92,6 +92,55 @@
   width: min(100%, 420px);
 }
 
+.tile-booksia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  min-height: 620px;
+  background:
+    radial-gradient(600px 500px at 90% 10%, rgba(225, 29, 72, 0.45), transparent 70%),
+    radial-gradient(500px 400px at 10% 100%, rgba(242, 193, 78, 0.18), transparent 70%),
+    #09090c;
+  color: #f5f5f7;
+}
+
+.tile-booksia .tile-kicker {
+  color: #f2c14e;
+}
+
+.tile-booksia h2 {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.tile-booksia .tile-tagline {
+  color: #b4b4bf;
+}
+
+.tile-booksia .link-more {
+  color: #f2c14e;
+}
+
+.button-booksia {
+  background: #e11d48;
+}
+
+.button-booksia:hover {
+  background: #be123c;
+}
+
+.tile-visual-booksia {
+  justify-content: center;
+  box-shadow: none;
+}
+
+.tile-visual-booksia img {
+  width: min(78%, 300px);
+  padding: 9px;
+  border-radius: 44px;
+  background: #1c1c22;
+  box-shadow: inset 0 0 0 2px #34343f, 0 40px 80px rgba(0, 0, 0, 0.55);
+}
+
 .more-soon {
   margin: 0;
   padding: 90px 22px 110px;
@@ -101,7 +150,8 @@
 }
 
 @media (max-width: 800px) {
-  .tile-simpledrop {
+  .tile-simpledrop,
+  .tile-booksia {
     grid-template-columns: 1fr;
   }
 
@@ -120,6 +170,10 @@
 
   .tile-visual {
     padding: 24px 0 40px 40px;
+  }
+
+  .tile-visual-booksia {
+    padding: 24px 0 48px;
   }
 }
 
