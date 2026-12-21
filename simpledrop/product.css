@@ -517,6 +517,7 @@ button.button {
 }
 
 .demo-cursor img {
+  max-width: none;
   position: absolute;
   left: 12px;
   top: 16px;
