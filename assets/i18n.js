@@ -105,9 +105,11 @@ function traduzirAtributos(dicionario) {
     const alt = imagem.getAttribute('alt')
     const altTraduzido = alt ? dicionario[normalizar(alt)] : undefined
     if (altTraduzido !== undefined) trocar(imagem, 'alt', altTraduzido)
-    const origem = imagem.getAttribute('src')
+    const origem = imagem.dataset.origem ?? imagem.getAttribute('src')
     const origemTraduzida = imagens[origem]
-    if (origemTraduzida) trocar(imagem, 'src', origemTraduzida)
+    if (!origemTraduzida) continue
+    imagem.dataset.origem = origem
+    trocar(imagem, 'src', origemTraduzida)
   }
   const descricao = document.querySelector('meta[name="description"]')
   const descricaoTraduzida = descricao ? dicionario[normalizar(descricao.content)] : undefined

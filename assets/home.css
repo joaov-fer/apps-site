@@ -1,6 +1,10 @@
 .home-hero {
+  padding: 88px 22px 170px;
+  background: url("ondas-claras.svg") bottom / 100% 170px no-repeat;
+}
+
+.hero-texto {
   text-align: center;
-  padding: 130px 22px 80px;
 }
 
 .eyebrow {
@@ -12,7 +16,7 @@
 
 .home-hero h1 {
   margin: 0;
-  font-size: clamp(48px, 8vw, 96px);
+  font-size: clamp(40px, 7vw, 92px);
   line-height: 1.02;
   letter-spacing: -0.035em;
   font-weight: 700;
@@ -22,7 +26,7 @@
 .lead {
   max-width: 620px;
   margin: 24px auto 0;
-  font-size: clamp(19px, 2.2vw, 24px);
+  font-size: clamp(19px, 1.8vw, 24px);
   line-height: 1.4;
   color: var(--ink-soft);
 }
@@ -37,14 +41,36 @@
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
-  min-height: 620px;
-  background:
-    radial-gradient(600px 500px at 95% 5%, rgba(255, 197, 61, 0.35), transparent 70%),
-    #f5f5f7;
+  min-height: 680px;
+  background: url("../simpledrop/media/wallpaper.webp") center / cover no-repeat, #4a35dc;
+  color: #fff;
+}
+
+.tile-simpledrop .tile-kicker {
+  color: #ffd35c;
+}
+
+.tile-simpledrop .tile-tagline {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.tile-simpledrop .button {
+  background: #fff;
+  color: #1d1d1f;
+}
+
+.tile-simpledrop .button:hover {
+  background: #ffe9ae;
+}
+
+.tile-simpledrop .link-more {
+  color: #fff;
 }
 
 .tile-copy {
-  padding: 64px 56px;
+  position: relative;
+  z-index: 1;
+  padding: 64px 24px 64px max(56px, calc(50vw - 600px));
 }
 
 .tile-icon {
@@ -80,23 +106,102 @@
 }
 
 .tile-visual {
+  position: relative;
   align-self: stretch;
   display: flex;
   justify-content: flex-end;
   align-items: center;
-  padding: 40px 0;
-  box-shadow: inset -3px 0 0 rgba(0, 0, 0, 0.12);
+  padding: 32px 0;
 }
 
-.tile-visual img {
-  width: min(100%, 420px);
+.tile-simpledrop .bandeja {
+  width: min(78%, 430px);
+}
+
+.tile-arquivos {
+  margin-right: auto;
+  display: grid;
+  gap: 26px;
+}
+
+.tile-arquivos figure {
+  width: 116px;
+  margin: 0;
+  text-align: center;
+}
+
+.tile-arquivos img {
+  width: 68px;
+  height: 68px;
+  margin: 0 auto 6px;
+  filter: drop-shadow(0 6px 12px rgba(20, 5, 50, 0.35));
+}
+
+.tile-arquivos figcaption {
+  font-size: 13px;
+  font-weight: 500;
+  text-shadow: 0 1px 4px rgba(20, 5, 50, 0.7);
+}
+
+.tile-arrasto {
+  position: absolute;
+  z-index: 1;
+  top: 44%;
+  right: min(66%, 365px);
+  width: 84px;
+  animation: arrastar 5s cubic-bezier(0.45, 0.05, 0.25, 1) infinite;
+}
+
+.tile-arrasto img {
+  filter: drop-shadow(0 14px 22px rgba(20, 5, 50, 0.5));
+}
+
+.tile-arrasto svg {
+  position: absolute;
+  left: 50px;
+  top: 54px;
+  width: 30px;
+  fill: #111;
+  stroke: #fff;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+@keyframes arrastar {
+  0% {
+    opacity: 0;
+    transform: translate(-150px, 90px);
+  }
+
+  12% {
+    opacity: 1;
+    transform: translate(-150px, 90px);
+  }
+
+  55%,
+  80% {
+    opacity: 1;
+    transform: none;
+  }
+
+  90%,
+  100% {
+    opacity: 0;
+    transform: translateX(50px) scale(0.7);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile-arrasto {
+    animation: none;
+  }
 }
 
 .tile-booksia {
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
-  min-height: 620px;
+  min-height: 680px;
   background:
     radial-gradient(650px 520px at 85% 20%, rgba(124, 58, 237, 0.55), transparent 70%),
     radial-gradient(500px 400px at 10% 100%, rgba(196, 181, 253, 0.12), transparent 70%),
@@ -133,7 +238,51 @@
   box-shadow: none;
 }
 
-.tile-visual-booksia img {
+.tile-capas {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  transform: rotate(-8deg) scale(1.2);
+  opacity: 0.6;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 35%);
+  mask-image: linear-gradient(90deg, transparent, #000 35%);
+}
+
+.tile-fileira {
+  display: flex;
+  gap: 16px;
+  width: max-content;
+  animation: deslizar 70s linear infinite;
+}
+
+.tile-fileira-volta {
+  animation-direction: reverse;
+}
+
+.tile-fileira img {
+  width: 190px;
+  aspect-ratio: 2 / 3;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+@keyframes deslizar {
+  to {
+    transform: translateX(calc(-50% - 8px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile-fileira {
+    animation: none;
+  }
+}
+
+.tile-visual-booksia .tile-celular {
+  position: relative;
   width: min(78%, 300px);
   padding: 9px;
   border-radius: 44px;
@@ -143,13 +292,31 @@
 
 .more-soon {
   margin: 0;
-  padding: 90px 22px 110px;
+  padding: 40px 22px 52px;
   text-align: center;
-  font-size: 21px;
+  font-size: 17px;
   color: var(--ink-soft);
 }
 
+@media (max-width: 1300px) {
+  .tile-arquivos figure:last-child {
+    display: none;
+  }
+
+  .tile-arquivos {
+    margin-bottom: 150px;
+  }
+  .tile-arrasto {
+    top: 56%;
+  }
+}
+
 @media (max-width: 800px) {
+  .home-hero {
+    padding: 64px 22px 120px;
+    background-size: 100% 110px;
+  }
+
   .tile-simpledrop,
   .tile-booksia {
     grid-template-columns: 1fr;
@@ -169,11 +336,20 @@
   }
 
   .tile-visual {
-    padding: 24px 0 40px 40px;
+    padding: 16px 0 24px;
+  }
+
+  .tile-arquivos {
+    display: none;
+  }
+
+  .tile-capas {
+    -webkit-mask-image: linear-gradient(transparent 12%, #000 40%);
+    mask-image: linear-gradient(transparent 12%, #000 40%);
   }
 
   .tile-visual-booksia {
-    padding: 24px 0 48px;
+    padding: 32px 0 48px;
   }
 }
 

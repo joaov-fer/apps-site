@@ -29,9 +29,11 @@
   </nav>
 
   <header class="home-hero">
-    <p class="eyebrow reveal">Apps para Mac, Windows e celular</p>
-    <h1 class="reveal">Pequenos apps.<br><span class="soft">Grandes atalhos.</span></h1>
-    <p class="lead reveal">Apps simples e caprichados, para trabalhar melhor e para se perder numa boa história.</p>
+    <div class="hero-texto">
+      <p class="eyebrow reveal">Apps para Mac, Windows e celular</p>
+      <h1 class="reveal">Pequenos apps.<br><span class="soft">Feitos com capricho.</span></h1>
+      <p class="lead reveal">Para trabalhar melhor e para se perder numa boa história.</p>
+    </div>
   </header>
 
   <main id="apps">
@@ -47,7 +49,16 @@
         </div>
       </div>
       <div class="tile-visual reveal">
-        <img src="simpledrop/media/pt-hero.webp" alt="A bandeja do SimpleDrop aberta na borda da tela, com imagens, um PDF, um vídeo, um texto e um link">
+        <div class="tile-arquivos" aria-hidden="true">
+          <figure><img data-miniatura="budget" alt=""><figcaption>Orçamento.xlsx</figcaption></figure>
+          <figure><img data-miniatura="invoice" alt=""><figcaption>Nota fiscal.pdf</figcaption></figure>
+          <figure><img data-miniatura="screenshot" alt=""><figcaption>Captura.png</figcaption></figure>
+        </div>
+        <div class="tile-arrasto" aria-hidden="true">
+          <img data-miniatura="sunset" alt="">
+          <svg viewBox="0 0 24 24"><path d="M5 3l14 8.2-6.2 1.3L10 19z"/></svg>
+        </div>
+        <span class="bandeja"><img src="simpledrop/media/pt-hero.webp" alt="A bandeja do SimpleDrop aberta na borda da tela, com imagens, um PDF, um vídeo, um texto e um link"></span>
       </div>
     </section>
 
@@ -62,7 +73,17 @@
         </div>
       </div>
       <div class="tile-visual tile-visual-booksia reveal">
-        <img src="booksia/media/tela-inicio.webp" alt="Tela inicial do Booksia com capas de HQs e livros">
+        <div class="tile-capas" aria-hidden="true">
+          <div class="tile-fileira">
+            <img src="booksia/media/capa-garconete.webp" alt="" loading="lazy"><img src="booksia/media/capa-sereia.webp" alt="" loading="lazy"><img src="booksia/media/capa-loba-da-serra.webp" alt="" loading="lazy"><img src="booksia/media/capa-noiva-substituta.webp" alt="" loading="lazy"><img src="booksia/media/capa-o-sinal-da-kestrel.webp" alt="" loading="lazy"><img src="booksia/media/capa-filho-escolheu.webp" alt="" loading="lazy"><img src="booksia/media/capa-genro.webp" alt="" loading="lazy"><img src="booksia/media/capa-um-ano-antes.webp" alt="" loading="lazy">
+            <img src="booksia/media/capa-garconete.webp" alt="" loading="lazy"><img src="booksia/media/capa-sereia.webp" alt="" loading="lazy"><img src="booksia/media/capa-loba-da-serra.webp" alt="" loading="lazy"><img src="booksia/media/capa-noiva-substituta.webp" alt="" loading="lazy"><img src="booksia/media/capa-o-sinal-da-kestrel.webp" alt="" loading="lazy"><img src="booksia/media/capa-filho-escolheu.webp" alt="" loading="lazy"><img src="booksia/media/capa-genro.webp" alt="" loading="lazy"><img src="booksia/media/capa-um-ano-antes.webp" alt="" loading="lazy">
+          </div>
+          <div class="tile-fileira tile-fileira-volta">
+            <img src="booksia/media/capa-filha-trocada.webp" alt="" loading="lazy"><img src="booksia/media/capa-aviso-do-futuro.webp" alt="" loading="lazy"><img src="booksia/media/capa-viuvo-da-vinicola.webp" alt="" loading="lazy"><img src="booksia/media/capa-baronesa-da-borracha.webp" alt="" loading="lazy"><img src="booksia/media/capa-bastidores-da-novela.webp" alt="" loading="lazy"><img src="booksia/media/capa-noiva-do-dragao.webp" alt="" loading="lazy"><img src="booksia/media/capa-pena-da-irma.webp" alt="" loading="lazy"><img src="booksia/media/capa-casei-com-o-mafioso.webp" alt="" loading="lazy">
+            <img src="booksia/media/capa-filha-trocada.webp" alt="" loading="lazy"><img src="booksia/media/capa-aviso-do-futuro.webp" alt="" loading="lazy"><img src="booksia/media/capa-viuvo-da-vinicola.webp" alt="" loading="lazy"><img src="booksia/media/capa-baronesa-da-borracha.webp" alt="" loading="lazy"><img src="booksia/media/capa-bastidores-da-novela.webp" alt="" loading="lazy"><img src="booksia/media/capa-noiva-do-dragao.webp" alt="" loading="lazy"><img src="booksia/media/capa-pena-da-irma.webp" alt="" loading="lazy"><img src="booksia/media/capa-casei-com-o-mafioso.webp" alt="" loading="lazy">
+          </div>
+        </div>
+        <img class="tile-celular" src="booksia/media/tela-inicio.webp" alt="Tela inicial do Booksia com capas de HQs e livros">
       </div>
     </section>
 
@@ -83,5 +104,7 @@
   <script src="textos.js"></script>
   <script src="assets/i18n.js"></script>
   <script src="assets/reveal.js"></script>
+  <script src="assets/thumbs.js"></script>
+  <script src="assets/miniaturas.js"></script>
 </body>
 </html>

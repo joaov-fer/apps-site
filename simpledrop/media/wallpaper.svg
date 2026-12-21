@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#2f6bff"/>
-      <stop offset="0.55" stop-color="#5b4cf0"/>
-      <stop offset="1" stop-color="#b43ad6"/>
+      <stop offset="0" stop-color="#1f4fe0"/>
+      <stop offset="0.55" stop-color="#4a35dc"/>
+      <stop offset="1" stop-color="#8a2fd0"/>
     </linearGradient>
     <linearGradient id="layer1" x1="0" y1="0" x2="1" y2="0.4">
-      <stop offset="0" stop-color="#1f8bff"/>
-      <stop offset="1" stop-color="#6a5cff"/>
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#6a48f5"/>
     </linearGradient>
     <linearGradient id="layer2" x1="0" y1="0" x2="1" y2="0.3">
       <stop offset="0" stop-color="#8b5cf6"/>
@@ -31,19 +31,19 @@
   </defs>
   <rect width="1600" height="900" fill="url(#sky)"/>
   <g filter="url(#depth)">
-    <path d="M0 330 C 260 220, 520 420, 820 330 S 1360 170, 1600 260 V 900 H 0 Z" fill="url(#layer1)"/>
-    <path d="M0 330 C 260 220, 520 420, 820 330 S 1360 170, 1600 260 V 900 H 0 Z" fill="url(#shine)"/>
+    <path d="M0 500 C 260 410, 520 580, 820 470 S 1360 200, 1600 270 V 900 H 0 Z" fill="url(#layer1)"/>
+    <path d="M0 500 C 260 410, 520 580, 820 470 S 1360 200, 1600 270 V 900 H 0 Z" fill="url(#shine)"/>
   </g>
   <g filter="url(#depth)">
-    <path d="M0 470 C 300 380, 600 560, 900 470 S 1400 360, 1600 430 V 900 H 0 Z" fill="url(#layer2)"/>
-    <path d="M0 470 C 300 380, 600 560, 900 470 S 1400 360, 1600 430 V 900 H 0 Z" fill="url(#shine)"/>
+    <path d="M0 620 C 300 540, 600 700, 900 600 S 1400 370, 1600 430 V 900 H 0 Z" fill="url(#layer2)"/>
+    <path d="M0 620 C 300 540, 600 700, 900 600 S 1400 370, 1600 430 V 900 H 0 Z" fill="url(#shine)"/>
   </g>
   <g filter="url(#depth)">
-    <path d="M0 610 C 340 540, 640 700, 980 610 S 1420 520, 1600 580 V 900 H 0 Z" fill="url(#layer3)"/>
-    <path d="M0 610 C 340 540, 640 700, 980 610 S 1420 520, 1600 580 V 900 H 0 Z" fill="url(#shine)"/>
+    <path d="M0 720 C 340 650, 640 790, 980 700 S 1420 530, 1600 580 V 900 H 0 Z" fill="url(#layer3)"/>
+    <path d="M0 720 C 340 650, 640 790, 980 700 S 1420 530, 1600 580 V 900 H 0 Z" fill="url(#shine)"/>
   </g>
   <g filter="url(#depth)">
-    <path d="M0 750 C 360 690, 700 830, 1040 750 S 1460 680, 1600 720 V 900 H 0 Z" fill="url(#layer4)"/>
-    <path d="M0 750 C 360 690, 700 830, 1040 750 S 1460 680, 1600 720 V 900 H 0 Z" fill="url(#shine)"/>
+    <path d="M0 815 C 360 755, 700 880, 1040 800 S 1460 690, 1600 725 V 900 H 0 Z" fill="url(#layer4)"/>
+    <path d="M0 815 C 360 755, 700 880, 1040 800 S 1460 690, 1600 725 V 900 H 0 Z" fill="url(#shine)"/>
   </g>
 </svg>

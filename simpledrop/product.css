@@ -43,19 +43,18 @@ button.button {
 }
 
 .pill-nav {
-  position: fixed;
+  position: sticky;
   top: 14px;
-  left: 50%;
   z-index: 30;
-  translate: -50% 0;
-  width: min(760px, calc(100% - 24px));
+  width: min(760px, calc(100% - 48px));
   height: 50px;
+  margin: 54px auto -104px;
   padding: 0 7px 0 16px;
   display: flex;
   align-items: center;
   gap: 20px;
   border-radius: 980px;
-  background: rgba(255, 255, 255, 0.75);
+  background: rgba(255, 255, 255, 0.88);
   backdrop-filter: saturate(180%) blur(20px);
   -webkit-backdrop-filter: saturate(180%) blur(20px);
   box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08), 0 10px 30px rgba(0, 0, 0, 0.08);
@@ -99,8 +98,31 @@ button.button {
 }
 
 .product-hero {
+  padding: 12px;
+}
+
+.hero-copy {
+  padding: 116px 22px 0;
   text-align: center;
-  padding: 150px 22px 40px;
+}
+
+.light .hero-copy .button {
+  background: #fff;
+  color: #1d1d1f;
+}
+
+.light .hero-copy .button:hover {
+  background: #ffe9ae;
+}
+
+.light .hero-copy .button.quiet {
+  background: rgba(24, 8, 60, 0.28);
+  color: #fff;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.55);
+}
+
+.light .hero-copy .button.quiet:hover {
+  background: rgba(24, 8, 60, 0.5);
 }
 
 .badge {
@@ -110,9 +132,9 @@ button.button {
   margin: 0 0 24px;
   padding: 6px 14px 6px 6px;
   border-radius: 980px;
-  background: #f5f5f7;
+  background: rgba(24, 8, 60, 0.3);
   font-size: 14px;
-  color: #424245;
+  color: #fff;
 }
 
 .badge img {
@@ -123,15 +145,13 @@ button.button {
 
 .product-hero h1 {
   margin: 0;
-  font-size: clamp(44px, 7.5vw, 88px);
+  font-size: clamp(40px, 6.6vw, 84px);
   line-height: 1.04;
   letter-spacing: -0.035em;
 }
 
 .glow {
-  background: linear-gradient(transparent 60%, rgba(255, 197, 61, 0.8) 60%, rgba(255, 197, 61, 0.8) 90%, transparent 90%);
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
+  color: #ffd35c;
 }
 
 .hero-lead {
@@ -139,7 +159,7 @@ button.button {
   margin: 24px auto 0;
   font-size: clamp(19px, 2.2vw, 24px);
   line-height: 1.4;
-  color: var(--night-soft);
+  color: rgba(255, 255, 255, 0.92);
 }
 
 .hero-actions {
@@ -154,20 +174,23 @@ button.button {
 .fine {
   margin: 16px 0 0;
   font-size: 13px;
-  color: #6e6e73;
-}
-
-.desk-stage {
-  position: relative;
-  max-width: 1120px;
-  margin: 40px auto 0;
-  padding: 0 22px;
+  color: #fff;
 }
 
 .demo-hint {
-  margin: 0 0 14px 8px;
+  position: absolute;
+  left: 50%;
+  bottom: 40px;
+  translate: -50% 0;
+  width: max-content;
+  max-width: calc(100% - 32px);
+  margin: 0;
+  padding: 10px 18px;
+  border-radius: 980px;
+  background: rgba(24, 8, 60, 0.62);
   font-size: 15px;
-  color: var(--amber);
+  font-weight: 500;
+  color: #fff;
   transition: opacity 0.4s;
 }
 
@@ -181,16 +204,22 @@ button.button {
 
 .desk {
   position: relative;
-  height: 560px;
+  min-height: max(820px, min(1000px, calc(100svh - 24px)));
   overflow: hidden;
-  border-radius: 22px;
-  background:
-    url("media/wallpaper.svg") center / cover no-repeat,
-    #4b5cf0;
-  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 40px 100px rgba(0, 0, 0, 0.12);
-  touch-action: none;
+  border-radius: 28px;
+  background: url("media/wallpaper.webp") center / cover no-repeat, #4a35dc;
+  color: #fff;
+}
+
+.desk-files,
+.demo-shelf {
   user-select: none;
   -webkit-user-select: none;
+}
+
+.desk-file,
+.demo-row {
+  touch-action: none;
 }
 
 .menubar {
@@ -217,8 +246,8 @@ button.button {
 
 .desk-files {
   position: absolute;
-  top: 56px;
-  left: 36px;
+  bottom: 40px;
+  left: max(36px, calc(50vw - 640px));
   display: grid;
   grid-template-columns: repeat(2, 104px);
   gap: 18px 12px;
@@ -269,8 +298,7 @@ button.button {
 .demo-handle {
   position: absolute;
   right: 0;
-  top: 50%;
-  translate: 0 -50%;
+  bottom: 165px;
   width: 14px;
   height: 120px;
   display: grid;
@@ -305,10 +333,11 @@ button.button {
 .demo-shelf {
   position: absolute;
   right: 0;
-  top: 50%;
-  translate: 105% -50%;
+  bottom: 40px;
+  z-index: 5;
+  translate: 105% 0;
   width: 320px;
-  height: 420px;
+  height: 370px;
   padding: 16px 16px 0;
   display: flex;
   flex-direction: column;
@@ -320,7 +349,7 @@ button.button {
 }
 
 .demo-shelf.open {
-  translate: 0 -50%;
+  translate: 0 0;
 }
 
 .demo-shelf.drop-target {
@@ -504,7 +533,7 @@ button.button {
 .stats {
   max-width: 1080px;
   margin: 0 auto;
-  padding: 140px 22px 40px;
+  padding: 110px 22px 40px;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 14px;
@@ -522,7 +551,26 @@ button.button {
 
 .stat-wide {
   grid-column: span 2;
-  background: linear-gradient(140deg, #fff1c9, #f5f5f7 70%);
+  background: #ffc53d;
+}
+
+.stat-preto {
+  background: #0b0b0d;
+  color: #fff;
+}
+
+.stat-violeta {
+  background: #5b36d9;
+  color: #fff;
+}
+
+.stat-creme {
+  background: #fff1c9;
+}
+
+.stat-azul {
+  background: #1f4fe0;
+  color: #fff;
 }
 
 .stat-number {
@@ -544,7 +592,7 @@ button.button {
   margin: 10px 0 0;
   font-size: 15px;
   line-height: 1.45;
-  color: #86868b;
+  opacity: 0.85;
 }
 
 .swatches {
@@ -563,7 +611,7 @@ button.button {
 .feature {
   max-width: 1120px;
   margin: 0 auto;
-  padding: 110px 22px;
+  padding: 70px 22px;
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
@@ -613,19 +661,36 @@ button.button {
   min-height: 460px;
   padding: 40px 0 40px 40px;
   overflow: hidden;
-  border-radius: 28px 0 0 28px;
-  background:
-    radial-gradient(500px 400px at 100% 0%, rgba(255, 197, 61, 0.3), transparent 70%),
-    #f5f5f7;
-  box-shadow: inset -3px 0 0 rgba(0, 0, 0, 0.12);
+  border-radius: 28px;
+  background: url("media/wallpaper.webp") no-repeat;
 }
 
-.screen-edge img {
+.edge-quente {
+  background-size: auto 230%;
+  background-position: 35% 100%;
+}
+
+.edge-azul {
+  background-size: auto 190%;
+  background-position: 70% 0;
+}
+
+.edge-rosa {
+  background-size: cover;
+  background-position: 50% 60%;
+}
+
+.screen-edge .bandeja {
   width: min(100%, 440px);
 }
 
-.screen-edge.wide img {
-  width: min(100%, 760px);
+.screen-edge.wide .bandeja {
+  width: min(100%, 800px);
+}
+
+.wide .bandeja img {
+  clip-path: inset(3.88% 1.35% 8.52% 6.74% round 20px 0 0 20px);
+  transform: translateX(1.35%);
 }
 
 .also {
@@ -652,42 +717,177 @@ button.button {
 }
 
 .also-card {
-  padding: 28px 24px;
+  overflow: hidden;
+  padding-bottom: 28px;
   border-radius: 24px;
   background: #f5f5f7;
 }
 
-.also-glyph {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border-radius: 12px;
-  background: #ffeec2;
-  color: var(--amber);
-  font-size: 22px;
+.cena {
+  position: relative;
+  height: 190px;
+  overflow: hidden;
+  background: url("media/wallpaper.webp") no-repeat;
 }
 
-.also-glyph svg {
-  width: 22px;
-  height: 22px;
+.cena-rosa {
+  background-size: auto 420%;
+  background-position: 62% 72%;
+}
+
+.cena-azul {
+  background-size: auto 380%;
+  background-position: 10% 45%;
+}
+
+.cena-quente {
+  background-size: auto 420%;
+  background-position: 30% 100%;
+}
+
+.cena-violeta {
+  background-size: auto 380%;
+  background-position: 85% 12%;
+}
+
+.cena-site {
+  position: absolute;
+  left: 24px;
+  top: 28px;
+  width: 150px;
+  height: 180px;
+  padding: 10px;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.cena-site i {
+  float: left;
+  width: 7px;
+  height: 7px;
+  margin: 0 4px 8px 0;
+  border-radius: 50%;
+  background: #d2d2d7;
+}
+
+.cena-site img {
+  clear: both;
+  width: 100%;
+  opacity: 0.35;
+}
+
+.cena-foto {
+  position: absolute;
+  right: 22px;
+  top: 62px;
+  width: 96px;
+  filter: drop-shadow(0 12px 18px rgba(24, 8, 60, 0.5));
+}
+
+.cena-seta {
+  position: absolute;
+  left: 58px;
+  top: 62px;
+  width: 28px;
+  fill: #111;
+  stroke: #fff;
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+.cena-lista {
+  position: absolute;
+  right: 0;
+  top: 34px;
+  width: calc(100% - 28px);
+  padding: 12px;
+  display: grid;
+  gap: 6px;
+  border-radius: 16px 0 0 16px;
+  background: #000;
+  box-shadow: 0 14px 34px rgba(24, 8, 60, 0.5);
+}
+
+.also-card .cena-lista p {
+  min-height: 48px;
+  margin: 0;
+  padding: 0 8px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #f5f5f7;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.also-card .cena-lista .cena-campo {
+  min-height: 38px;
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.22);
+}
+
+.cena-lista svg {
+  flex: none;
+  width: 20px;
   fill: none;
-  stroke: currentColor;
+  stroke: var(--accent);
   stroke-width: 1.8;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 
+.cena-lista img {
+  width: 34px;
+}
+
+.cena-tela {
+  position: absolute;
+  inset: 34px 32px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.2);
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.75);
+}
+
+.cena-tela b {
+  position: absolute;
+  background: #000;
+}
+
+.cena-tela b:nth-child(1) {
+  left: 0;
+  top: 32px;
+  width: 12px;
+  height: 58px;
+  border-radius: 0 8px 8px 0;
+}
+
+.cena-tela b:nth-child(2) {
+  left: calc(50% - 32px);
+  top: 0;
+  width: 64px;
+  height: 12px;
+  border-radius: 0 0 8px 8px;
+}
+
+.cena-tela b:nth-child(3) {
+  right: 0;
+  top: 16px;
+  width: 54px;
+  height: 90px;
+  border-radius: 10px 0 0 10px;
+}
+
 .also-card h3 {
-  margin: 18px 0 0;
+  margin: 22px 24px 0;
   font-size: 19px;
 }
 
 .also-card p {
-  margin: 8px 0 0;
+  margin: 8px 24px 0;
   font-size: 15px;
   line-height: 1.45;
-  color: #86868b;
+  color: #6e6e73;
 }
 
 .video-stage {
@@ -706,8 +906,13 @@ button.button {
   margin: 40px 12px;
   padding: 120px 22px;
   border-radius: 28px;
-  background: #f5f5f7;
+  background: radial-gradient(620px 420px at 50% 0%, rgba(106, 72, 245, 0.5), transparent 70%), #0b0b0d;
+  color: #f5f5f7;
   text-align: center;
+}
+
+.privacy .link-more {
+  color: #ffd35c;
 }
 
 .lock {
@@ -716,7 +921,7 @@ button.button {
   height: 64px;
   margin: 0 auto 28px;
   fill: none;
-  stroke: var(--amber);
+  stroke: var(--accent);
   stroke-width: 1.6;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -735,11 +940,14 @@ button.button {
   margin: 20px auto 28px;
   font-size: 21px;
   line-height: 1.45;
-  color: var(--night-soft);
+  color: #b4b4bf;
 }
 
 .pricing {
-  padding: 120px 22px 60px;
+  margin: 12px;
+  padding: 110px 22px;
+  border-radius: 28px;
+  background: #ffc53d;
 }
 
 .price-card {
@@ -747,8 +955,8 @@ button.button {
   margin: 0 auto;
   padding: 40px 36px;
   border-radius: 28px;
-  background: linear-gradient(160deg, #fff6dc 0%, #fff 55%);
-  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08), 0 30px 60px rgba(0, 0, 0, 0.08);
+  background: #fff;
+  box-shadow: 0 30px 60px rgba(120, 70, 0, 0.22);
 }
 
 .price-tag {
@@ -837,8 +1045,27 @@ button.button {
 }
 
 .get {
-  padding: 80px 22px 140px;
+  margin: 12px;
+  padding: 100px 22px 210px;
+  border-radius: 28px;
+  background: url("media/wallpaper.webp") center / cover no-repeat, #4a35dc;
+  color: #fff;
   text-align: center;
+}
+
+.light .get .button {
+  background: #fff;
+  color: #1d1d1f;
+}
+
+.light .get .button:hover {
+  background: #ffe9ae;
+}
+
+.light .get .button.quiet {
+  background: rgba(24, 8, 60, 0.35);
+  color: #fff;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.55);
 }
 
 .get-icon {
@@ -846,6 +1073,14 @@ button.button {
   height: 96px;
   margin: 0 auto 24px;
   border-radius: 22px;
+}
+
+@media (max-width: 1000px) {
+  .demo-hint {
+    left: auto;
+    right: 24px;
+    translate: none;
+  }
 }
 
 @media (max-width: 900px) {
@@ -884,12 +1119,31 @@ button.button {
   }
 
   .desk {
-    height: 520px;
+    min-height: 0;
+    padding-bottom: 480px;
   }
 
   .desk-files {
-    left: 16px;
-    grid-template-columns: 92px;
+    left: 12px;
+    bottom: 24px;
+    grid-template-columns: repeat(2, 92px);
+  }
+
+  .demo-hint {
+    right: 50%;
+    bottom: 400px;
+    translate: 50% 0;
+    padding: 8px 14px;
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .demo-shelf {
+    bottom: 24px;
+  }
+
+  .badge {
+    margin-top: 8px;
   }
 
   .menubar-left span {
@@ -898,7 +1152,7 @@ button.button {
 
   .demo-shelf {
     width: 240px;
-    height: 380px;
+    height: 360px;
   }
 
   .screen-edge {

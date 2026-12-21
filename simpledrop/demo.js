@@ -296,7 +296,7 @@ edgeHandle.addEventListener('pointerleave', handleShelfLeave)
 shelf.addEventListener('pointerenter', handleShelfEnter)
 shelf.addEventListener('pointerleave', handleShelfLeave)
 
-const tourObserver = new IntersectionObserver(startTourWhenSeen, { threshold: 0.6 })
+const tourObserver = new IntersectionObserver(startTourWhenSeen, { threshold: 0.4 })
 tourObserver.observe(desk)
 
 const demoVideo = document.querySelector('#video video')
