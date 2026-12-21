@@ -16,7 +16,7 @@ function imagensDoIdioma(idioma) {
 
 window.TEXTOS_DA_PAGINA = {
   en: {
-    'BooksIa · HQs e livros para maratonar': 'BooksIa · Comics and books to binge',
+    'Booksia · HQs e livros para maratonar': 'Booksia · Comics and books to binge',
     'Romances, viradas e segredos de família em HQs e livros ilustrados, um capítulo de cada vez. Os 3 primeiros capítulos de cada obra são grátis.': 'Romance, plot twists and family secrets in comics and illustrated books, one chapter at a time. The first 3 chapters of every title are free.',
     'Catálogo': 'Catalog',
     'Para iPhone e Android · em breve': 'For iPhone and Android · coming soon',
@@ -80,14 +80,14 @@ window.TEXTOS_DA_PAGINA = {
     'Os capítulos que você já abriu ficam guardados no aparelho e podem ser lidos sem conexão.': 'Chapters you have already opened are saved on your device and can be read without a connection.',
     'Como cancelo a assinatura?': 'How do I cancel?',
     'Nos ajustes da sua conta da App Store ou do Google Play, ou pelo app em Perfil → Gerenciar assinatura. Veja mais no <a href="suporte.html">suporte</a>.': 'In your App Store or Google Play account settings, or in the app under Profile → Manage subscription. More on the <a href="suporte.html">support page</a>.',
-    'Tela inicial do BooksIa com o destaque A Garçonete que Era Dona do Hotel e o Top 10': 'BooksIa home screen featuring The Waitress Who Owned the Hotel and the Top 10',
-    'Leitor de HQ do BooksIa mostrando o capítulo 1 em rolagem vertical': 'BooksIa comic reader showing chapter 1 in vertical scroll',
-    'Leitor de livro do BooksIa com ilustração e texto do capítulo 1': 'BooksIa book reader with an illustration and the text of chapter 1',
+    'Tela inicial do Booksia com o destaque A Garçonete que Era Dona do Hotel e o Top 10': 'Booksia home screen featuring The Waitress Who Owned the Hotel and the Top 10',
+    'Leitor de HQ do Booksia mostrando o capítulo 1 em rolagem vertical': 'Booksia comic reader showing chapter 1 in vertical scroll',
+    'Leitor de livro do Booksia com ilustração e texto do capítulo 1': 'Booksia book reader with an illustration and the text of chapter 1',
     'Página do título A Garçonete que Era Dona do Hotel com as opções HQ e Livro ilustrado': 'Title page of The Waitress Who Owned the Hotel with the Comic and Illustrated book options',
     '@imagens': imagensDoIdioma('en')
   },
   es: {
-    'BooksIa · HQs e livros para maratonar': 'BooksIa · Cómics y libros para maratonear',
+    'Booksia · HQs e livros para maratonar': 'Booksia · Cómics y libros para maratonear',
     'Romances, viradas e segredos de família em HQs e livros ilustrados, um capítulo de cada vez. Os 3 primeiros capítulos de cada obra são grátis.': 'Romance, giros y secretos de familia en cómics y libros ilustrados, un capítulo a la vez. Los 3 primeros capítulos de cada obra son gratis.',
     'Catálogo': 'Catálogo',
     'Para iPhone e Android · em breve': 'Para iPhone y Android · muy pronto',
@@ -151,9 +151,9 @@ window.TEXTOS_DA_PAGINA = {
     'Os capítulos que você já abriu ficam guardados no aparelho e podem ser lidos sem conexão.': 'Los capítulos que ya abriste se guardan en el dispositivo y se pueden leer sin conexión.',
     'Como cancelo a assinatura?': '¿Cómo cancelo la suscripción?',
     'Nos ajustes da sua conta da App Store ou do Google Play, ou pelo app em Perfil → Gerenciar assinatura. Veja mais no <a href="suporte.html">suporte</a>.': 'En los ajustes de tu cuenta de la App Store o de Google Play, o en la app, en Perfil → Gestionar suscripción. Más información en <a href="suporte.html">soporte</a>.',
-    'Tela inicial do BooksIa com o destaque A Garçonete que Era Dona do Hotel e o Top 10': 'Pantalla de inicio de BooksIa con La Mesera que Era Dueña del Hotel destacada y el Top 10',
-    'Leitor de HQ do BooksIa mostrando o capítulo 1 em rolagem vertical': 'Lector de cómics de BooksIa mostrando el capítulo 1 en desplazamiento vertical',
-    'Leitor de livro do BooksIa com ilustração e texto do capítulo 1': 'Lector de libros de BooksIa con una ilustración y el texto del capítulo 1',
+    'Tela inicial do Booksia com o destaque A Garçonete que Era Dona do Hotel e o Top 10': 'Pantalla de inicio de Booksia con La Mesera que Era Dueña del Hotel destacada y el Top 10',
+    'Leitor de HQ do Booksia mostrando o capítulo 1 em rolagem vertical': 'Lector de cómics de Booksia mostrando el capítulo 1 en desplazamiento vertical',
+    'Leitor de livro do Booksia com ilustração e texto do capítulo 1': 'Lector de libros de Booksia con una ilustración y el texto del capítulo 1',
     'Página do título A Garçonete que Era Dona do Hotel com as opções HQ e Livro ilustrado': 'Página de La Mesera que Era Dueña del Hotel con las opciones Cómic y Libro ilustrado',
     '@imagens': imagensDoIdioma('es')
   }

@@ -1,7 +1,7 @@
 :root {
   --ink: #1d1d1f;
   --ink-soft: #6e6e73;
-  --brand: #e11d48;
+  --brand: #0071e3;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
 }
@@ -109,4 +109,8 @@ footer {
 .idiomas button[aria-current="true"] {
   opacity: 1;
   background: rgba(127, 127, 127, 0.16);
+}
+
+.bk-legal {
+  --brand: #6d28d9;
 }

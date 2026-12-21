@@ -98,14 +98,14 @@
   align-items: center;
   min-height: 620px;
   background:
-    radial-gradient(600px 500px at 90% 10%, rgba(225, 29, 72, 0.45), transparent 70%),
-    radial-gradient(500px 400px at 10% 100%, rgba(242, 193, 78, 0.18), transparent 70%),
+    radial-gradient(650px 520px at 85% 20%, rgba(124, 58, 237, 0.55), transparent 70%),
+    radial-gradient(500px 400px at 10% 100%, rgba(196, 181, 253, 0.12), transparent 70%),
     #09090c;
   color: #f5f5f7;
 }
 
 .tile-booksia .tile-kicker {
-  color: #f2c14e;
+  color: #c4b5fd;
 }
 
 .tile-booksia h2 {
@@ -117,15 +117,15 @@
 }
 
 .tile-booksia .link-more {
-  color: #f2c14e;
+  color: #c4b5fd;
 }
 
 .button-booksia {
-  background: #e11d48;
+  background: #7c3aed;
 }
 
 .button-booksia:hover {
-  background: #be123c;
+  background: #6d28d9;
 }
 
 .tile-visual-booksia {

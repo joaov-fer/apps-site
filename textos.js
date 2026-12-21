@@ -11,7 +11,7 @@ window.TEXTOS_DA_PAGINA = {
     'HQs e livros para maratonar.': 'Comics and books to binge.',
     'Mais apps a caminho.': 'More apps on the way.',
     'A bandeja do SimpleDrop aberta na borda da tela, com imagens, um PDF, um vídeo, um texto e um link': 'The SimpleDrop shelf open on the edge of the screen, with images, a PDF, a video, a text and a link',
-    'Tela inicial do BooksIa com capas de HQs e livros': 'BooksIa home screen with comic and book covers',
+    'Tela inicial do Booksia com capas de HQs e livros': 'Booksia home screen with comic and book covers',
     '@imagens': {
       'simpledrop/media/pt-hero.webp': 'simpledrop/media/en-hero.webp',
       'booksia/media/tela-inicio.webp': 'booksia/media/en/tela-inicio.webp'
@@ -29,7 +29,7 @@ window.TEXTOS_DA_PAGINA = {
     'HQs e livros para maratonar.': 'Cómics y libros para maratonear.',
     'Mais apps a caminho.': 'Más apps en camino.',
     'A bandeja do SimpleDrop aberta na borda da tela, com imagens, um PDF, um vídeo, um texto e um link': 'La bandeja de SimpleDrop abierta en el borde de la pantalla, con imágenes, un PDF, un video, un texto y un enlace',
-    'Tela inicial do BooksIa com capas de HQs e livros': 'Pantalla de inicio de BooksIa con portadas de cómics y libros',
+    'Tela inicial do Booksia com capas de HQs e livros': 'Pantalla de inicio de Booksia con portadas de cómics y libros',
     '@imagens': {
       'simpledrop/media/pt-hero.webp': 'simpledrop/media/en-hero.webp',
       'booksia/media/tela-inicio.webp': 'booksia/media/es/tela-inicio.webp'
