@@ -63,9 +63,15 @@ a {
 }
 
 .global-nav .brand {
-  font-weight: 600;
-  font-size: 14px;
+  display: flex;
+  align-items: center;
   margin-right: auto;
+  opacity: 1;
+}
+
+.global-nav .brand img {
+  display: block;
+  height: 24px;
 }
 
 .global-nav a {
@@ -148,10 +154,16 @@ a {
   padding: 28px 22px;
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 12px 28px;
 }
 
-.site-footer .inner span:first-child {
+.site-footer .footer-logo {
+  display: block;
+  height: 22px;
+}
+
+.site-footer .inner > span:first-of-type {
   margin-right: auto;
 }
 
