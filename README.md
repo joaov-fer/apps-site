@@ -29,3 +29,7 @@ npx electron marketing/capture.js site
 ```
 
 Saem em `marketing/output/site/` como PNG; aqui ficam convertidas para WebP.
+
+## Publicação
+
+O site está no GitHub Pages, no domínio https://adomn.pro (arquivo `CNAME`). O DNS fica na Hostinger: quatro registros A para os IPs do GitHub Pages e `www` como CNAME para `joaov-fer.github.io`. Cada push na `main` publica.
