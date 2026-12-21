@@ -15,10 +15,10 @@ const TOUR_DELAY_MS = 1600
 const TOUR_EASING = 'cubic-bezier(0.45, 0.05, 0.25, 1)'
 
 const DESK_FILES = [
-  { id: 'beach', name: 'Praia.jpg', kind: 'JPG' },
-  { id: 'contract', name: 'Contrato.pdf', kind: 'PDF' },
-  { id: 'logo', name: 'Logo.png', kind: 'PNG' },
-  { id: 'demo', name: 'Demo.mov', kind: 'MOV' }
+  { id: 'beach', name: { pt: 'Praia.jpg', en: 'Beach.jpg', es: 'Playa.jpg' }, kind: 'JPG' },
+  { id: 'contract', name: { pt: 'Contrato.pdf', en: 'Contract.pdf', es: 'Contrato.pdf' }, kind: 'PDF' },
+  { id: 'logo', name: { pt: 'Logo.png', en: 'Logo.png', es: 'Logo.png' }, kind: 'PNG' },
+  { id: 'demo', name: { pt: 'Demo.mov', en: 'Demo.mov', es: 'Demo.mov' }, kind: 'MOV' }
 ]
 
 const drag = { file: null, ghost: null, source: null, origin: null }
@@ -26,6 +26,15 @@ const shelfItems = []
 let closeTimer = null
 let hasInteracted = false
 let isTourRunning = false
+
+function pageLanguage() {
+  return document.documentElement.lang || 'pt-BR'
+}
+
+function fileName(file) {
+  const language = pageLanguage().slice(0, 2)
+  return file.name[language] ?? file.name.en
+}
 
 function fileById(fileId) {
   return DESK_FILES.find((file) => file.id === fileId)
@@ -41,7 +50,7 @@ function buildDeskIcon(file) {
   image.src = thumbnails[file.id]
   image.alt = ''
   image.draggable = false
-  label.textContent = file.name
+  label.textContent = fileName(file)
   icon.append(image, label)
   return icon
 }
@@ -57,7 +66,7 @@ function buildShelfRow(file) {
   image.src = thumbnails[file.id]
   image.alt = ''
   image.draggable = false
-  name.textContent = file.name
+  name.textContent = fileName(file)
   kind.textContent = file.kind
   text.append(name, kind)
   row.append(image, text)
@@ -253,12 +262,23 @@ function startTourWhenSeen(entries, observer) {
 
 function showClock() {
   const now = new Date()
-  const dateFormatter = new Intl.DateTimeFormat('pt-BR', { weekday: 'short', day: 'numeric', month: 'short' })
-  const timeFormatter = new Intl.DateTimeFormat('pt-BR', { hour: '2-digit', minute: '2-digit' })
+  const language = pageLanguage()
+  const dateFormatter = new Intl.DateTimeFormat(language, { weekday: 'short', day: 'numeric', month: 'short' })
+  const timeFormatter = new Intl.DateTimeFormat(language, { hour: '2-digit', minute: '2-digit' })
   const dateText = dateFormatter.format(now)
   const cleanDate = dateText.replaceAll('.', '').replaceAll(',', '').replace(' de ', ' ')
   const timeText = timeFormatter.format(now)
   deskClock.textContent = `${cleanDate}   ${timeText}`
+}
+
+function relabelForLanguage() {
+  for (const icon of desk.querySelectorAll('.desk-file')) {
+    const file = fileById(icon.dataset.id)
+    const label = icon.querySelector('span')
+    label.textContent = fileName(file)
+  }
+  renderShelf()
+  showClock()
 }
 
 const deskIcons = DESK_FILES.map(buildDeskIcon)
@@ -266,6 +286,7 @@ desk.querySelector('.desk-files').append(...deskIcons)
 renderShelf()
 showClock()
 setInterval(showClock, 30000)
+document.addEventListener('idioma', relabelForLanguage)
 
 desk.addEventListener('pointerdown', handlePointerDown)
 window.addEventListener('pointermove', handlePointerMove)

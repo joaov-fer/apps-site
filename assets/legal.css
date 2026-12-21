@@ -81,3 +81,32 @@ footer {
   color: var(--ink-soft);
   font-size: 13px;
 }
+
+.idiomas {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.idiomas button {
+  padding: 6px 7px;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  opacity: 0.55;
+  cursor: pointer;
+}
+
+.idiomas button:hover {
+  opacity: 0.85;
+}
+
+.idiomas button[aria-current="true"] {
+  opacity: 1;
+  background: rgba(127, 127, 127, 0.16);
+}
