@@ -32,4 +32,18 @@ Saem em `marketing/output/site/` como PNG; aqui ficam convertidas para WebP.
 
 ## Publicação
 
-O site está no GitHub Pages, no domínio https://adomn.pro (arquivo `CNAME`). O DNS fica na Hostinger: quatro registros A para os IPs do GitHub Pages e `www` como CNAME para `joaov-fer.github.io`. Cada push na `main` publica.
+O site fica na Cloudflare (conta do dono), num Worker chamado `adomn` que só serve os arquivos estáticos, com HTTPS automático. O DNS do `adomn.pro` também é da Cloudflare desde 21/12/2026 (nameservers `miguel.ns.cloudflare.com` e `stella.ns.cloudflare.com`); os registros de e-mail do ImprovMX (MX e SPF) ficam lá.
+
+Para publicar, depois de commitar:
+
+```bash
+./publicar.sh
+```
+
+O script exporta o último commit para uma pasta temporária e publica só ela (sem `.git`, `README.md`, `CNAME`, `wrangler.jsonc` nem o próprio script). Precisa do Node 22 e do login da Cloudflare (`npx wrangler login`). Endereço provisório: https://adomn.booksia-servidor.workers.dev
+
+O GitHub Pages (arquivo `CNAME`) foi o endereço antigo e deixa de receber o tráfego quando o DNS passa para a Cloudflare.
+
+## Idiomas
+
+`assets/i18n.js` abre cada página no idioma do navegador (pt, es; o resto em inglês) e põe o seletor PT · EN · ES no menu (`<div class="idiomas" data-idiomas></div>`). O HTML fica em português; cada página tem um `textos.js` com o inglês e o espanhol, indexado pelo texto em português. Páginas de suporte, privacidade e termos têm uma `<section lang="...">` por idioma e mostram só a do visitante.
