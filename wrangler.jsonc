@@ -7,5 +7,9 @@
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "none"
   },
-  "workers_dev": true
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "adomn.pro", "custom_domain": true },
+    { "pattern": "www.adomn.pro", "custom_domain": true }
+  ]
 }
