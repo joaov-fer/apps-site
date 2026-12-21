@@ -44,11 +44,7 @@
   font-family: var(--bk-serifa);
   font-size: 20px;
   font-weight: 700;
-  color: var(--bk-marca);
-}
-
-.bk-brand b {
-  color: var(--bk-ouro);
+  color: #f3e3cf;
 }
 
 .bk-brand img {
