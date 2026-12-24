@@ -24,6 +24,7 @@ const TEXTOS_COMUNS = {
     'Booksia · Suporte': 'Booksia · Support',
     'Booksia · Política de privacidade': 'Booksia · Privacy policy',
     'Booksia · Termos de uso': 'Booksia · Terms of use',
+    'Booksia · Excluir conta': 'Booksia · Delete account',
     'SimpleDrop · Suporte': 'SimpleDrop · Support',
     'SimpleDrop · Privacidade': 'SimpleDrop · Privacy',
     'ADOMN SOFTWARE · Suporte': 'ADOMN SOFTWARE · Support'
@@ -47,6 +48,7 @@ const TEXTOS_COMUNS = {
     'Booksia · Suporte': 'Booksia · Soporte',
     'Booksia · Política de privacidade': 'Booksia · Política de privacidad',
     'Booksia · Termos de uso': 'Booksia · Términos de uso',
+    'Booksia · Excluir conta': 'Booksia · Eliminar cuenta',
     'SimpleDrop · Suporte': 'SimpleDrop · Soporte',
     'SimpleDrop · Privacidade': 'SimpleDrop · Privacidad',
     'ADOMN SOFTWARE · Suporte': 'ADOMN SOFTWARE · Soporte'
