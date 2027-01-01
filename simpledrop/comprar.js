@@ -11,9 +11,7 @@ function enviarParaCompra() {
 }
 
 function baixarTeste() {
-  const ehWindows = navigator.userAgent.includes('Windows')
-  const sistema = ehWindows ? 'windows' : 'mac'
-  location.href = `/api/simpledrop/baixar?sistema=${sistema}`
+  location.href = '/api/simpledrop/baixar?sistema=mac'
 }
 
 for (const botao of document.querySelectorAll('[data-comprar]')) botao.addEventListener('click', enviarParaCompra)
