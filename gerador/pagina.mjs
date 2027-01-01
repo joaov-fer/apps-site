@@ -1,6 +1,8 @@
 import { enderecoCompleto, montarCabeca, montarRodape, montarSeletorDeIdioma } from './partes.mjs'
 import { EMPRESA } from './site.mjs'
 
+const ATALHO_COM_VARIAS_TECLAS = /<kbd>[^<]*<\/kbd>(?: <kbd>[^<]*<\/kbd>)+/g
+
 function dadosDaTrilha({ textos, pagina }) {
   const inicio = { '@type': 'ListItem', position: 1, name: 'SimpleDrop', item: enderecoCompleto(textos.paginaDoApp) }
   const indice = { '@type': 'ListItem', position: 2, name: textos.interface.artigos, item: enderecoCompleto(textos.base) }
@@ -53,7 +55,7 @@ function conviteFinal(textos) {
 }
 
 function conteudoDoArtigo({ textos, pagina, data }) {
-  const corpoComTeclasJuntas = pagina.corpo.trim().replaceAll('</kbd> <kbd>', '</kbd>&nbsp;<kbd>')
+  const corpoComTeclasJuntas = pagina.corpo.trim().replace(ATALHO_COM_VARIAS_TECLAS, '<span class="atalho-inteiro">$&</span>')
   const outros = textos.artigos.filter((artigo) => artigo.chave !== pagina.chave)
   const cartoes = outros.map((artigo) => cartaoDoArtigo({ artigo, nivel: 'h3' }))
   return `    <article>

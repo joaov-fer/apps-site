@@ -164,6 +164,10 @@
   content: counter(passo);
 }
 
+.atalho-inteiro {
+  white-space: nowrap;
+}
+
 .artigo-corpo > ul {
   display: grid;
   gap: 14px;
