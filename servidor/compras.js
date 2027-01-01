@@ -2,7 +2,7 @@ import { criarSessao, buscarSessao, lerAvisoAssinado } from './stripe.js'
 import { buscarPorPedido, buscarPorSessao, emitirLicenca, revogarPorPagamento } from './licencas.js'
 
 const PRODUTO = 'simpledrop'
-const PRECOS = { brl: 6990, usd: 1400 }
+const PRECOS = { brl: 4990, usd: 999 }
 const IDIOMAS_DO_STRIPE = { pt: 'pt-BR', en: 'en', es: 'es' }
 const AVISOS_DA_CHAVE = { pt: 'Sua chave está aqui', en: 'Your key is here', es: 'Tu clave está aquí' }
 const AVISOS_DE_PAGAMENTO = ['checkout.session.completed', 'checkout.session.async_payment_succeeded']

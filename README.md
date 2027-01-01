@@ -51,7 +51,7 @@ O GitHub Pages (arquivo `CNAME`) foi o endereço antigo e deixa de receber o tr�
 
 ## Venda do SimpleDrop
 
-O mesmo Worker `adomn` atende `/api/simpledrop/*` (código em `servidor/`). O pagamento é no Stripe Checkout: R$ 69,90 para quem está no Brasil e US$ 14 no resto do mundo. As licenças ficam no banco D1 `adomn-licencas`, cada chave vale em até 3 computadores (10 no total, contando trocas), e reembolso total ou contestação cancela a chave.
+O mesmo Worker `adomn` atende `/api/simpledrop/*` (código em `servidor/`). O pagamento é no Stripe Checkout: R$ 49,90 para quem está no Brasil e US$ 9,99 no resto do mundo. As licenças ficam no banco D1 `adomn-licencas`, cada chave vale em até 3 computadores (10 no total, contando trocas), e reembolso total ou contestação cancela a chave.
 
 A venda está no ar desde 01/01/2027, só para Mac. A configuração abaixo já foi feita, uma vez só:
 
