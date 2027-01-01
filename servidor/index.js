@@ -1,6 +1,7 @@
 import { abrirCompra, mostrarCompra, receberAviso } from './compras.js'
 import { ativar, desativar } from './ativacoes.js'
 import { baixarInstalador } from './instaladores.js'
+import { contarVisita } from './visitas.js'
 
 const ROTAS = {
   'POST /api/simpledrop/comprar': abrirCompra,
@@ -8,7 +9,8 @@ const ROTAS = {
   'POST /api/simpledrop/aviso-stripe': receberAviso,
   'POST /api/simpledrop/ativar': ativar,
   'POST /api/simpledrop/desativar': desativar,
-  'GET /api/simpledrop/baixar': baixarInstalador
+  'GET /api/simpledrop/baixar': baixarInstalador,
+  'POST /api/visita': contarVisita
 }
 
 export default {

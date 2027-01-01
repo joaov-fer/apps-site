@@ -13,6 +13,9 @@
     { "binding": "LICENCAS", "database_name": "adomn-licencas", "database_id": "1cc24131-0b19-4db5-a05a-9b5c7e29b75e" }
   ],
   "r2_buckets": [{ "binding": "INSTALADORES", "bucket_name": "adomn-instaladores" }],
+  "ratelimits": [
+    { "name": "LIMITE_DE_VISITAS", "namespace_id": "1001", "simple": { "limit": 20, "period": 60 } }
+  ],
   "vars": { "SITE": "https://adomn.pro" },
   "workers_dev": true,
   "routes": [

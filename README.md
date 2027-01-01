@@ -45,6 +45,24 @@ O script exporta o último commit para uma pasta temporária e publica só ela (
 
 O GitHub Pages (arquivo `CNAME`) foi o endereço antigo e deixa de receber o tráfego quando o DNS passa para a Cloudflare.
 
+## Visitas
+
+`assets/contador.js` conta aberturas de página e cliques nos botões com `data-baixar` e `data-comprar`, sem cookies. O Worker soma tudo na tabela `visitas` do D1 (dia, ação, página, origem e país), sem guardar IP. Página nova precisa só da linha `<script src="/assets/contador.js" type="module"></script>`.
+
+Para ver os números:
+
+```bash
+node numeros.mjs
+```
+
+Para saber qual divulgação trouxe a pessoa, use um link marcado, como `https://adomn.pro/simpledrop/?utm_source=reddit`. Sem marca, a origem é o site anterior ou `direto`.
+
+A tabela foi criada uma vez só:
+
+```bash
+npx wrangler d1 execute adomn-licencas --remote --file servidor/esquema-visitas.sql
+```
+
 ## Idiomas
 
 `assets/i18n.js` abre cada página no idioma do navegador (pt, es; o resto em inglês) e põe o seletor PT · EN · ES no menu (`<div class="idiomas" data-idiomas></div>`). O HTML fica em português; cada página tem um `textos.js` com o inglês e o espanhol, indexado pelo texto em português. Páginas de suporte, privacidade e termos têm uma `<section lang="...">` por idioma e mostram só a do visitante.
