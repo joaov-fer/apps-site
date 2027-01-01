@@ -7,6 +7,13 @@ const IMAGENS_EM_INGLES = {
 
 window.TEXTOS_DA_PAGINA = {
   en: {
+    'pagamento único · R$ 69,90 no Brasil': 'one-time payment · R$69.90 in Brazil',
+    'Até 3 computadores, Mac ou Windows': 'Up to 3 computers, Mac or Windows',
+    'Testar 3 dias grátis': 'Try free for 3 days',
+    'Seus arquivos não saem do seu computador.': 'Your files never leave your computer.',
+    'Seus arquivos e textos, nunca. Na compra pelo site, o app envia só a chave e um código do computador para ativar a licença e conferir de tempos em tempos.': 'Your files and texts, never. If you buy on the website, the app only sends the key and a code for your computer to activate the license and check it from time to time.',
+    'arquivos enviados': 'files uploaded',
+    'Sem conta, sem nuvem, sem rastreamento. A bandeja só guarda um atalho para o arquivo original, e remover um item nunca apaga nada.': 'No account, no cloud, no tracking. The shelf only keeps a shortcut to the original file, and removing an item never deletes anything.',
     'SimpleDrop · Seus arquivos a uma borda de distância': 'SimpleDrop · Your files, one edge away',
     'Uma bandeja na borda da tela para guardar arquivos, imagens, textos e links enquanto você trabalha. Para Mac e Windows.': 'A shelf on the edge of your screen to keep files, images, texts and links while you work. For Mac and Windows.',
     'Vídeo': 'Video',
@@ -90,6 +97,13 @@ window.TEXTOS_DA_PAGINA = {
     '@imagens': IMAGENS_EM_INGLES
   },
   es: {
+    'pagamento único · R$ 69,90 no Brasil': 'pago único · R$ 69,90 en Brasil',
+    'Até 3 computadores, Mac ou Windows': 'Hasta 3 computadoras, Mac o Windows',
+    'Testar 3 dias grátis': 'Probar gratis 3 días',
+    'Seus arquivos não saem do seu computador.': 'Tus archivos no salen de tu computadora.',
+    'Seus arquivos e textos, nunca. Na compra pelo site, o app envia só a chave e um código do computador para ativar a licença e conferir de tempos em tempos.': 'Tus archivos y textos, nunca. Si compras en el sitio, la app solo envía la clave y un código de la computadora para activar la licencia y comprobarla de vez en cuando.',
+    'arquivos enviados': 'archivos enviados',
+    'Sem conta, sem nuvem, sem rastreamento. A bandeja só guarda um atalho para o arquivo original, e remover um item nunca apaga nada.': 'Sin cuenta, sin nube, sin rastreo. La bandeja solo guarda un acceso al archivo original, y quitar un elemento nunca borra nada.',
     'SimpleDrop · Seus arquivos a uma borda de distância': 'SimpleDrop · Tus archivos, a un borde de distancia',
     'Uma bandeja na borda da tela para guardar arquivos, imagens, textos e links enquanto você trabalha. Para Mac e Windows.': 'Una bandeja en el borde de la pantalla para guardar archivos, imágenes, textos y enlaces mientras trabajas. Para Mac y Windows.',
     'Vídeo': 'Video',

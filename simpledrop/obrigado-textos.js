@@ -1,0 +1,42 @@
+window.TEXTOS_DA_PAGINA = {
+  en: {
+    'SimpleDrop · Sua licença': 'SimpleDrop · Your license',
+    'Buscando sua licença…': 'Looking up your license…',
+    'Obrigado por comprar!': 'Thank you for buying!',
+    'Esta é a sua chave. Guarde em um lugar seguro: ela vale em até 3 computadores.': 'This is your key. Keep it somewhere safe: it works on up to 3 computers.',
+    'Copiar': 'Copy',
+    'Chave copiada.': 'Key copied.',
+    '1. Baixe o SimpleDrop': '1. Download SimpleDrop',
+    'Baixar para Mac': 'Download for Mac',
+    'Baixar para Windows': 'Download for Windows',
+    '2. Cole a chave': '2. Paste your key',
+    'Clique no ícone do SimpleDrop na barra de menus, ou na bandeja do sistema no Windows, escolha “Licença…” e cole a chave.': 'Click the SimpleDrop icon in the menu bar, or in the system tray on Windows, choose “License…” and paste the key.',
+    'Salve esta página nos favoritos para ver a chave de novo.': 'Bookmark this page to see your key again.',
+    'Pagamento em processamento': 'Payment processing',
+    'Ainda não recebemos a confirmação do pagamento. Esta página se atualiza sozinha.': 'We haven’t received the payment confirmation yet. This page updates by itself.',
+    'Licença cancelada': 'License canceled',
+    'Esta compra foi reembolsada ou contestada, e a chave não vale mais.': 'This purchase was refunded or disputed, and the key no longer works.',
+    'Não encontramos sua compra': 'We couldn’t find your purchase',
+    'Atualize a página. Se continuar, escreva para <a href="mailto:suporte@adomn.pro">suporte@adomn.pro</a> com o recibo do pagamento.': 'Refresh the page. If it persists, write to <a href="mailto:suporte@adomn.pro">suporte@adomn.pro</a> with your payment receipt.'
+  },
+  es: {
+    'SimpleDrop · Sua licença': 'SimpleDrop · Tu licencia',
+    'Buscando sua licença…': 'Buscando tu licencia…',
+    'Obrigado por comprar!': '¡Gracias por tu compra!',
+    'Esta é a sua chave. Guarde em um lugar seguro: ela vale em até 3 computadores.': 'Esta es tu clave. Guárdala en un lugar seguro: vale en hasta 3 computadoras.',
+    'Copiar': 'Copiar',
+    'Chave copiada.': 'Clave copiada.',
+    '1. Baixe o SimpleDrop': '1. Descarga SimpleDrop',
+    'Baixar para Mac': 'Descargar para Mac',
+    'Baixar para Windows': 'Descargar para Windows',
+    '2. Cole a chave': '2. Pega la clave',
+    'Clique no ícone do SimpleDrop na barra de menus, ou na bandeja do sistema no Windows, escolha “Licença…” e cole a chave.': 'Haz clic en el ícono de SimpleDrop en la barra de menús, o en la bandeja del sistema en Windows, elige “Licencia…” y pega la clave.',
+    'Salve esta página nos favoritos para ver a chave de novo.': 'Guarda esta página en favoritos para volver a ver la clave.',
+    'Pagamento em processamento': 'Pago en proceso',
+    'Ainda não recebemos a confirmação do pagamento. Esta página se atualiza sozinha.': 'Todavía no recibimos la confirmación del pago. Esta página se actualiza sola.',
+    'Licença cancelada': 'Licencia cancelada',
+    'Esta compra foi reembolsada ou contestada, e a chave não vale mais.': 'Esta compra fue reembolsada o disputada, y la clave ya no vale.',
+    'Não encontramos sua compra': 'No encontramos tu compra',
+    'Atualize a página. Se continuar, escreva para <a href="mailto:suporte@adomn.pro">suporte@adomn.pro</a> com o recibo do pagamento.': 'Actualiza la página. Si continúa, escribe a <a href="mailto:suporte@adomn.pro">suporte@adomn.pro</a> con el recibo del pago.'
+  }
+}

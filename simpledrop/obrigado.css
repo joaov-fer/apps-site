@@ -1,0 +1,39 @@
+main > div {
+  padding-top: 32px;
+}
+
+.chave {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 16px;
+  border-radius: 14px;
+  background: #f5f5f7;
+}
+
+.chave code {
+  flex: 1;
+  font-size: 18px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.chave button,
+.baixar a {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 980px;
+  background: #1d1d1f;
+  color: #fff;
+  font: inherit;
+  font-size: 15px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.baixar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}

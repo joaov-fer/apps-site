@@ -27,7 +27,7 @@
       <a href="../">Outros apps</a>
     </div>
     <div class="idiomas" data-idiomas></div>
-    <button class="pill-buy" type="button">Comprar</button>
+    <button class="pill-buy" type="button" data-comprar>Comprar</button>
   </nav>
 
   <header id="topo" class="product-hero">
@@ -41,8 +41,8 @@
         <h1 class="reveal">Seus arquivos a uma<br><span class="glow">borda de distância.</span></h1>
         <p class="hero-lead reveal">Arraste qualquer coisa até a borda da tela. Ela fica guardada ali até você precisar, em qualquer app.</p>
         <div class="hero-actions reveal">
-          <button class="button" type="button">Comprar · US$ 14</button>
-          <button class="button quiet" type="button">Baixar teste grátis</button>
+          <button class="button" type="button" data-comprar>Comprar · US$ 14</button>
+          <button class="button quiet" type="button" data-baixar>Testar 3 dias grátis</button>
         </div>
         <p class="fine reveal">Pagamento único · macOS 12 ou posterior · Windows 10 ou 11</p>
       </div>
@@ -83,8 +83,8 @@
     </div>
     <div class="stat stat-creme reveal">
       <span class="stat-number">0</span>
-      <span class="stat-label">dados coletados</span>
-      <p>Nada sai do seu computador.</p>
+      <span class="stat-label">arquivos enviados</span>
+      <p>Seus arquivos não saem do seu computador.</p>
     </div>
     <div class="stat stat-azul reveal">
       <span class="stat-number">2</span>
@@ -169,7 +169,7 @@
   <section id="privacidade" class="privacy reveal">
     <svg class="lock" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/><path d="M12 14.5v2"/></svg>
     <h2>Seus arquivos não saem<br>do seu computador.</h2>
-    <p>Sem conta, sem nuvem, sem coleta de dados. A bandeja só guarda um atalho para o arquivo original, e remover um item nunca apaga nada.</p>
+    <p>Sem conta, sem nuvem, sem rastreamento. A bandeja só guarda um atalho para o arquivo original, e remover um item nunca apaga nada.</p>
     <a class="link-more" href="privacidade.html">Política de privacidade</a>
   </section>
 
@@ -178,16 +178,16 @@
     <div class="price-card reveal">
       <p class="price-tag">Vitalício</p>
       <p class="price"><span>US$</span>14</p>
-      <p class="price-note">pagamento único</p>
+      <p class="price-note">pagamento único · R$ 69,90 no Brasil</p>
       <ul>
         <li>Todos os recursos</li>
-        <li>Mac e Windows</li>
+        <li>Até 3 computadores, Mac ou Windows</li>
         <li>Sem assinatura e sem conta</li>
         <li>Atualizações da versão 1</li>
         <li>Suporte de quem faz o app</li>
       </ul>
-      <button class="button full" type="button">Comprar o SimpleDrop</button>
-      <button class="button quiet full" type="button">Baixar teste grátis</button>
+      <button class="button full" type="button" data-comprar>Comprar o SimpleDrop</button>
+      <button class="button quiet full" type="button" data-baixar>Testar 3 dias grátis</button>
     </div>
   </section>
 
@@ -211,7 +211,7 @@
     </details>
     <details class="reveal">
       <summary>O SimpleDrop envia algum dado?</summary>
-      <p>Não. Ele não tem conta, não usa nuvem e não coleta dados. Tudo fica no seu computador.</p>
+      <p>Seus arquivos e textos, nunca. Na compra pelo site, o app envia só a chave e um código do computador para ativar a licença e conferir de tempos em tempos.</p>
     </details>
     <details class="reveal">
       <summary>Preciso de ajuda. Onde peço?</summary>
@@ -223,8 +223,8 @@
     <img class="get-icon reveal" src="../assets/simpledrop-icon.png" alt="">
     <h2 class="reveal">Deixe a borda trabalhar por você.</h2>
     <div class="hero-actions reveal">
-      <button class="button" type="button">Comprar · US$ 14</button>
-      <button class="button quiet" type="button">Baixar teste grátis</button>
+      <button class="button" type="button" data-comprar>Comprar · US$ 14</button>
+      <button class="button quiet" type="button" data-baixar>Testar 3 dias grátis</button>
     </div>
   </section>
 
@@ -245,5 +245,6 @@
   <script src="../assets/thumbs.js"></script>
   <script src="../assets/miniaturas.js"></script>
   <script src="demo.js"></script>
+  <script src="comprar.js"></script>
 </body>
 </html>

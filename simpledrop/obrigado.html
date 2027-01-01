@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>SimpleDrop · Sua licença</title>
+  <link rel="icon" href="../assets/simpledrop-icon-small.png">
+  <link rel="stylesheet" href="../assets/legal.css">
+  <link rel="stylesheet" href="obrigado.css">
+</head>
+<body>
+  <header>
+    <img src="../assets/simpledrop-icon-small.png" alt="">
+    <strong>SimpleDrop</strong>
+    <nav><a href="./">SimpleDrop</a><a href="suporte.html">Suporte</a></nav>
+    <div class="idiomas" data-idiomas></div>
+  </header>
+  <main>
+    <div data-estado="carregando">
+      <h1>Buscando sua licença…</h1>
+    </div>
+    <div data-estado="paga" hidden>
+      <h1>Obrigado por comprar!</h1>
+      <p>Esta é a sua chave. Guarde em um lugar seguro: ela vale em até 3 computadores.</p>
+      <p class="chave"><code id="chave"></code><button id="copiar" type="button">Copiar</button></p>
+      <p id="copiada" class="note" role="status" hidden>Chave copiada.</p>
+      <h2>1. Baixe o SimpleDrop</h2>
+      <p class="baixar"><a href="/api/simpledrop/baixar?sistema=mac">Baixar para Mac</a><a href="/api/simpledrop/baixar?sistema=windows">Baixar para Windows</a></p>
+      <h2>2. Cole a chave</h2>
+      <p>Clique no ícone do SimpleDrop na barra de menus, ou na bandeja do sistema no Windows, escolha “Licença…” e cole a chave.</p>
+      <p class="note">Salve esta página nos favoritos para ver a chave de novo.</p>
+    </div>
+    <div data-estado="pendente" hidden>
+      <h1>Pagamento em processamento</h1>
+      <p>Ainda não recebemos a confirmação do pagamento. Esta página se atualiza sozinha.</p>
+    </div>
+    <div data-estado="revogada" hidden>
+      <h1>Licença cancelada</h1>
+      <p>Esta compra foi reembolsada ou contestada, e a chave não vale mais.</p>
+    </div>
+    <div data-estado="falha" hidden>
+      <h1>Não encontramos sua compra</h1>
+      <p>Atualize a página. Se continuar, escreva para <a href="mailto:suporte@adomn.pro">suporte@adomn.pro</a> com o recibo do pagamento.</p>
+    </div>
+  </main>
+  <footer>ADOMN SOFTWARE LTDA · CNPJ 70.740.981/0001-99</footer>
+  <script src="obrigado-textos.js"></script>
+  <script src="../assets/i18n.js"></script>
+  <script src="obrigado.js"></script>
+</body>
+</html>

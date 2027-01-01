@@ -1,12 +1,19 @@
 {
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
   "name": "adomn",
+  "main": "servidor/index.js",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./publicar-aqui",
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "none"
+    "not_found_handling": "none",
+    "run_worker_first": ["/api/*"]
   },
+  "d1_databases": [
+    { "binding": "LICENCAS", "database_name": "adomn-licencas", "database_id": "1cc24131-0b19-4db5-a05a-9b5c7e29b75e" }
+  ],
+  "r2_buckets": [{ "binding": "INSTALADORES", "bucket_name": "adomn-instaladores" }],
+  "vars": { "SITE": "https://adomn.pro" },
   "workers_dev": true,
   "routes": [
     { "pattern": "adomn.pro", "custom_domain": true },
