@@ -63,6 +63,23 @@ A tabela foi criada uma vez só:
 npx wrangler d1 execute adomn-licencas --remote --file servidor/esquema-visitas.sql
 ```
 
+## Artigos
+
+Os artigos existem em cinco idiomas, cada um com o seu endereço: `/simpledrop/artigos/` (português), `/en/simpledrop/articles/`, `/es/simpledrop/articulos/`, `/fr/simpledrop/articles/` e `/de/simpledrop/artikel/`.
+
+O HTML deles e o `sitemap.xml` são gerados. Para mudar um texto ou um preço, editar `gerador/textos/<idioma>.mjs` e rodar:
+
+```bash
+node gerador/gerar.mjs
+```
+
+Depois, commitar os textos e as páginas geradas juntos. A pasta `gerador/` não vai para o ar.
+
+- Os preços ficam em `precos`, no começo de cada arquivo de texto. Ao conferir os preços de novo, trocar também a data nos textos e em `gerador/site.mjs`.
+- Artigo novo: criar o objeto nos cinco arquivos, com a mesma `chave`, e pôr na lista `artigos`.
+- Imagem de compartilhamento: `simpledrop/media/artigos/<idioma>-<chave>.jpg`, em 1200×630.
+- O visual está em `simpledrop/artigo.css`, por cima do `product.css`.
+
 ## Idiomas
 
 `assets/i18n.js` abre cada página no idioma do navegador (pt, es; o resto em inglês) e põe o seletor PT · EN · ES no menu (`<div class="idiomas" data-idiomas></div>`). O HTML fica em português; cada página tem um `textos.js` com o inglês e o espanhol, indexado pelo texto em português. Páginas de suporte, privacidade e termos têm uma `<section lang="...">` por idioma e mostram só a do visitante.
