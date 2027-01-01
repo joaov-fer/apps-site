@@ -4,7 +4,7 @@ Página principal com todos os apps e uma página de produto para cada um.
 
 - `index.html`: página principal, com um bloco por app.
 - `assets/`: estilos e scripts comuns (`site.css`, `reveal.js`), ícones dos apps.
-- `simpledrop/`: página do SimpleDrop, com a demonstração interativa (`demo.js`) e as imagens em `media/`.
+- `simpledrop/`: página do SimpleDrop, com uma bandeja que funciona na própria página (`bolso.js` e `atalho.js`), os textos em `textos.js` e as imagens e vídeos em `media/`.
 
 ## Novo app
 
@@ -22,13 +22,14 @@ Abrir http://localhost:8765.
 
 ## Imagens do SimpleDrop
 
-As capturas da bandeja vêm do repositório do SimpleDrop:
+As imagens e os vídeos vêm do repositório do SimpleDrop:
 
 ```bash
 npx electron marketing/capture.js site
+npx electron marketing/capture.js film
 ```
 
-Saem em `marketing/output/site/` como PNG; aqui ficam convertidas para WebP.
+As imagens saem em `marketing/output/site/` como PNG e aqui ficam em WebP (`share` em JPG). Os vídeos saem em `marketing/output/video/demo-<idioma>.mp4`; as capas `demo-<idioma>.jpg` são quadros deles. Os desenhos de `media/objetos/` são os mesmos de `marketing/studio/assets/objetos/`.
 
 ## Publicação
 
