@@ -47,3 +47,23 @@ O GitHub Pages (arquivo `CNAME`) foi o endereço antigo e deixa de receber o tr�
 ## Idiomas
 
 `assets/i18n.js` abre cada página no idioma do navegador (pt, es; o resto em inglês) e põe o seletor PT · EN · ES no menu (`<div class="idiomas" data-idiomas></div>`). O HTML fica em português; cada página tem um `textos.js` com o inglês e o espanhol, indexado pelo texto em português. Páginas de suporte, privacidade e termos têm uma `<section lang="...">` por idioma e mostram só a do visitante.
+
+## Venda do SimpleDrop
+
+O mesmo Worker `adomn` atende `/api/simpledrop/*` (código em `servidor/`). O pagamento é no Stripe Checkout: R$ 69,90 para quem está no Brasil e US$ 14 no resto do mundo. As licenças ficam no banco D1 `adomn-licencas`, cada chave vale em até 3 computadores (10 no total, contando trocas), e reembolso total ou contestação cancela a chave.
+
+Até estar configurada, a venda fica no ramo `venda-simpledrop`. Para colocar no ar, uma vez só:
+
+```bash
+npx wrangler d1 execute adomn-licencas --remote --file servidor/esquema.sql
+npx wrangler r2 bucket create adomn-instaladores
+npx wrangler secret put STRIPE_CHAVE
+npx wrangler secret put STRIPE_SEGREDO_AVISO
+npx wrangler secret put LICENCA_CHAVE_PRIVADA
+```
+
+- `STRIPE_CHAVE`: chave restrita da conta Stripe da ADOMN, só com escrita em Checkout Sessions.
+- `STRIPE_SEGREDO_AVISO`: segredo do webhook `https://adomn.pro/api/simpledrop/aviso-stripe`, com os eventos `checkout.session.completed`, `checkout.session.async_payment_succeeded`, `charge.refunded` e `charge.dispute.created`.
+- `LICENCA_CHAVE_PRIVADA`: item "SimpleDrop chave das licencas" do Keychain do Mac do João. Não gerar outra: o app só aceita licenças assinadas por ela.
+
+Os instaladores vão para o R2 como `simpledrop/SimpleDrop.dmg` e `simpledrop/SimpleDrop-Setup.exe`.
