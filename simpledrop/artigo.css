@@ -9,65 +9,6 @@
   text-decoration: none;
 }
 
-.idioma-menu {
-  position: relative;
-}
-
-.idioma-menu summary {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  min-height: 40px;
-  padding: 0 12px;
-  border-radius: 10px;
-  list-style: none;
-  cursor: pointer;
-}
-
-.idioma-menu summary::-webkit-details-marker {
-  display: none;
-}
-
-.idioma-menu summary::after {
-  width: 8px;
-  height: 8px;
-  border-right: 2px solid;
-  border-bottom: 2px solid;
-  rotate: 45deg;
-  translate: 0 -2px;
-  content: "";
-}
-
-.idioma-menu summary:hover,
-.idioma-menu[open] summary {
-  background: rgba(0, 0, 0, 0.08);
-}
-
-.idioma-menu ul {
-  position: absolute;
-  top: calc(100% + 6px);
-  right: 0;
-  min-width: 170px;
-  padding: 6px;
-  border-radius: 14px;
-  background: #fff;
-  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1), 0 16px 40px rgba(0, 0, 0, 0.18);
-}
-
-.idioma-menu a {
-  display: block;
-  padding: 10px 14px;
-  border-radius: 9px;
-}
-
-.idioma-menu a:hover {
-  background: var(--mesa);
-}
-
-.idioma-menu a[aria-current] {
-  font-weight: 800;
-}
-
 .artigo-topo {
   padding: clamp(32px, 5vw, 72px) max(var(--margem), calc((100vw - var(--largura)) / 2)) clamp(44px, 6vw, 88px);
   background: var(--amarelo);
@@ -221,6 +162,13 @@
   font-size: 17px;
   font-weight: 800;
   content: counter(passo);
+}
+
+.artigo-corpo > ul {
+  display: grid;
+  gap: 14px;
+  padding-left: 1.1em;
+  list-style: disc;
 }
 
 .dica-do-texto {
@@ -526,6 +474,15 @@
 
 .cartao-pastas {
   background: #2f5bff;
+  color: #fff;
+}
+
+.cartao-mover {
+  background: var(--amarelo);
+}
+
+.cartao-historico {
+  background: var(--tinta);
   color: #fff;
 }
 

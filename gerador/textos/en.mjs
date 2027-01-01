@@ -1,10 +1,11 @@
 import { aviso, captura, dica, escolhas, fichaDoApp, janelaDoFinder, passos, perguntas, resposta, tabela } from '../blocos.mjs'
+import { ENDERECOS, PRECOS } from './comuns.mjs'
+import { artigoHistorico, artigoMover } from './copiar/en.mjs'
+import { en as produto } from './produto/en.mjs'
 
 const idioma = 'en'
-const precos = { simpledrop: '$9.99', dropover: '$7.99', yoink: '$8.99', unclutter: '$32.99', dockside: '$5.99', dropzone: '$35' }
-const pastas = '/en/simpledrop/articles/select-files-from-different-folders-mac/'
-const comparacao = '/en/simpledrop/articles/dropover-vs-yoink/'
-const alternativas = '/en/simpledrop/articles/dropover-alternatives/'
+const precos = PRECOS.en
+const { pastas, comparacao, alternativas } = ENDERECOS.en
 
 const artigoPastas = {
   chave: 'pastas',
@@ -140,7 +141,7 @@ ${tabela({
       ['Shelves', 'Many, with names and colors', 'One, which groups files into stacks'],
       ['Actions', 'ZIP, resize and convert images, extract text, PDF', 'Not mentioned on its page'],
       ['Share by link', 'Yes, with its own cloud, iCloud, Dropbox, Google Drive and others', 'Not mentioned on its page'],
-      ['History of what you copy', 'Not mentioned on its page', 'Yes'],
+      ['History of what you copy', 'We didn’t find it on the site. It pastes your last copy and reopens recent shelves', 'Yes. Leaves password managers out'],
       ['iPhone and iPad', 'Not mentioned on its page', 'Yes, with a separate app'],
       ['Automation', 'Apple Shortcuts, scripts and watched folders', 'Apple Shortcuts']
     ]
@@ -166,9 +167,14 @@ ${escolhas([
   ])}
 
 <h2>What about SimpleDrop?</h2>
-<p>That’s ours. It sits at the edge, like Yoink, and it compresses, converts and shrinks images, like Dropover. You can also browse your Mac’s folders inside the shelf and search inside the texts you keep.</p>
+<p>That’s ours. It puts three things in one panel: the shelf, a history of what you copy and your Mac’s folders. It sits at the edge, like Yoink. With a shortcut, it opens in the middle of the screen, ready to search.</p>
+<ul>
+<li><b>History:</b> it’s off by default. If you turn it on, it keeps your texts, or everything you copy. Anything your password manager marks as a password is left out, as in Yoink. We didn’t find an automatic history on Dropover’s site.</li>
+<li><b>Folders:</b> you open, search, move, rename and delete files without leaving the shelf. We didn’t find this on the Dropover and Yoink sites. Dropover copies and moves files to the folders you use most.</li>
+<li><b>Actions:</b> it compresses to ZIP, converts and shrinks images, like Dropover.</li>
+</ul>
 ${captura({ idioma, nome: 'pastas', alt: 'SimpleDrop with the Downloads folder open and three files selected', legenda: 'In SimpleDrop, your Mac’s folders open inside the shelf.' })}
-<p><b>What it doesn’t have:</b> an iPhone app, sharing by link, or automation. If you need those, go with one of the two above. It’s also new: it came out in January 2027, and the others have years behind them.</p>
+<p><b>What it doesn’t have:</b> an iPhone app, sharing by link, reading text in images, watched folders, or automation. Dropover does almost all of that, and Yoink has the iPhone app. If you need those, go with one of them. It’s also new: it came out in January 2027, and the others have years behind them.</p>
 <p>It costs ${precos.simpledrop}, once, for up to 3 Macs, with a 7-day trial. It runs on macOS 12 or later.</p>
 
 <h2>Our advice</h2>
@@ -277,10 +283,10 @@ ${tabela({
 <div id="simpledrop">${fichaDoApp({
     nome: 'SimpleDrop',
     para: 'For having the shelf and your Mac’s folders in one place.',
-    texto: `<p>Drag to the edge and drop. It also opens with a shortcut, in the middle of the screen, with search. It compresses, converts, shrinks images and keeps projects apart. Your files never leave the Mac.</p>${captura({ idioma, nome: 'acoes', alt: 'The SimpleDrop action menu, with compress to ZIP, convert and shrink by half', legenda: 'SimpleDrop’s actions, one right-click away.' })}`,
+    texto: `<p>Drag to the edge and drop. It also opens with a shortcut, in the middle of the screen, with search. If you turn it on, it also keeps what you copy. It compresses, converts, shrinks images and keeps projects apart. Your files never leave the Mac.</p>${captura({ idioma, nome: 'acoes', alt: 'The SimpleDrop action menu, with compress to ZIP, convert and shrink by half', legenda: 'SimpleDrop’s actions, one right-click away.' })}`,
     cuidado: 'It has no iPhone app, sharing by link or automation. It’s new, from January 2027, and only for Mac for now.',
     fatos: [`${precos.simpledrop}, once, up to 3 Macs`, '7-day trial', 'macOS 12 or later'],
-    site: '<a href="/simpledrop/">SimpleDrop’s page</a>'
+    site: `<a href="${produto.endereco}">SimpleDrop’s page</a>`
   })}</div>
 
 <h2>How to choose well</h2>
@@ -301,6 +307,8 @@ export const en = {
   regiao: 'en_US',
   nome: 'English',
   base: '/en/simpledrop/articles/',
+  paginaDoApp: produto.endereco,
+  produto,
   dataEscrita: 'January 1, 2027',
   interface: {
     pular: 'Skip to content',
@@ -325,5 +333,5 @@ export const en = {
     h1: 'Articles',
     chamada: 'Short guides to handle files on a Mac. Written by the people who make SimpleDrop.'
   },
-  artigos: [artigoPastas, artigoComparacao, artigoAlternativas]
+  artigos: [artigoPastas, artigoMover, artigoHistorico, artigoComparacao, artigoAlternativas]
 }

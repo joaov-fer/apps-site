@@ -1,4 +1,4 @@
-const TAMANHOS_DAS_CAPTURAS = { hero: { largura: 1010, altura: 1452 }, acoes: { largura: 1520, altura: 1280 }, pastas: { largura: 1520, altura: 1280 } }
+const TAMANHOS_DAS_CAPTURAS = { hero: { largura: 1010, altura: 1452 }, acoes: { largura: 1520, altura: 1280 }, pastas: { largura: 1520, altura: 1280 }, busca: { largura: 1520, altura: 1280 } }
 
 function juntar(partes) {
   return partes.join('\n')

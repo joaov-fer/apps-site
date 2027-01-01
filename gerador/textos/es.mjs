@@ -1,10 +1,11 @@
 import { aviso, captura, dica, escolhas, fichaDoApp, janelaDoFinder, passos, perguntas, resposta, tabela } from '../blocos.mjs'
+import { ENDERECOS, PRECOS } from './comuns.mjs'
+import { artigoHistorico, artigoMover } from './copiar/es.mjs'
+import { es as produto } from './produto/es.mjs'
 
 const idioma = 'es'
-const precos = { simpledrop: '9,99 US$', dropover: '8,99 € en España y MX$179 en México', yoink: '9,99 € en España y MX$99 en México', unclutter: '32,99 € en España y MX$699 en México', dockside: '5,99 US$', dropzone: '35 US$' }
-const pastas = '/es/simpledrop/articulos/seleccionar-archivos-de-carpetas-diferentes-mac/'
-const comparacao = '/es/simpledrop/articulos/dropover-o-yoink/'
-const alternativas = '/es/simpledrop/articulos/alternativas-a-dropover/'
+const precos = PRECOS.es
+const { pastas, comparacao, alternativas } = ENDERECOS.es
 
 const artigoPastas = {
   chave: 'pastas',
@@ -140,7 +141,7 @@ ${tabela({
       ['Bandejas', 'Varias, con nombre y color', 'Una, que agrupa archivos en pilas'],
       ['Acciones', 'ZIP, reducir y convertir imágenes, extraer texto, PDF', 'Su página no lo menciona'],
       ['Compartir con enlace', 'Sí, con nube propia, iCloud, Dropbox, Google Drive y otras', 'Su página no lo menciona'],
-      ['Historial de lo que copias', 'Su página no lo menciona', 'Sí'],
+      ['Historial de lo que copias', 'No lo encontramos en su web. Pega lo último que copiaste y reabre bandejas recientes', 'Sí. Deja fuera los gestores de contraseñas'],
       ['iPhone y iPad', 'Su página no lo menciona', 'Sí, con una app aparte'],
       ['Automatización', 'Atajos de Apple, scripts y carpetas vigiladas', 'Atajos de Apple']
     ]
@@ -167,9 +168,14 @@ ${escolhas([
   ])}
 
 <h2>¿Y SimpleDrop?</h2>
-<p>Es la nuestra. Vive en el borde, como Yoink, y comprime, convierte y reduce imágenes, como Dropover. También puedes recorrer las carpetas del Mac dentro de la bandeja y buscar dentro de los textos guardados.</p>
+<p>Es la nuestra. Junta tres cosas en el mismo panel: la bandeja, el historial de lo que copias y las carpetas del Mac. Vive en el borde, como Yoink. Con un atajo, se abre en el centro de la pantalla, lista para buscar.</p>
+<ul>
+<li><b>Historial:</b> viene desactivado. Si lo activas, guarda los textos o todo lo que copias. Lo que tu gestor de contraseñas marca como contraseña queda fuera, como en Yoink. En la web de Dropover no encontramos un historial automático.</li>
+<li><b>Carpetas:</b> abres, buscas, mueves, renombras y borras archivos sin salir de la bandeja. No lo encontramos en las webs de Dropover y Yoink. Dropover copia y mueve archivos a las carpetas que más usas.</li>
+<li><b>Acciones:</b> comprime en ZIP, convierte y reduce imágenes, como Dropover.</li>
+</ul>
 ${captura({ idioma, nome: 'pastas', alt: 'SimpleDrop con la carpeta Descargas abierta y tres archivos marcados', legenda: 'En SimpleDrop, las carpetas del Mac se abren dentro de la bandeja.' })}
-<p><b>Lo que no tiene:</b> app para iPhone, enlaces para compartir ni automatización. Si necesitas eso, quédate con una de las dos de arriba. También es nueva: salió en enero de 2027, y las otras llevan años.</p>
+<p><b>Lo que no tiene:</b> app para iPhone, enlaces para compartir, lectura de texto en imágenes, carpetas vigiladas ni automatización. Dropover hace casi todo eso, y Yoink tiene la app de iPhone. Si lo necesitas, quédate con una de ellas. También es nueva: salió en enero de 2027, y las otras llevan años.</p>
 <p>Cuesta ${precos.simpledrop}, una sola vez, para hasta 3 Mac, con 7 días de prueba. Funciona en macOS 12 o posterior.</p>
 
 <h2>Nuestro consejo</h2>
@@ -278,10 +284,10 @@ ${tabela({
 <div id="simpledrop">${fichaDoApp({
     nome: 'SimpleDrop',
     para: 'Para tener la bandeja y las carpetas del Mac en el mismo sitio.',
-    texto: `<p>Arrastras hasta el borde y sueltas. También se abre con un atajo, en el centro de la pantalla, con búsqueda. Comprime, convierte, reduce imágenes y separa las cosas por proyecto. Tus archivos no salen del Mac.</p>${captura({ idioma, nome: 'acoes', alt: 'El menú de acciones de SimpleDrop, con comprimir en ZIP, convertir y reducir a la mitad', legenda: 'Las acciones de SimpleDrop, con un clic derecho.' })}`,
+    texto: `<p>Arrastras hasta el borde y sueltas. También se abre con un atajo, en el centro de la pantalla, con búsqueda. Si activas la opción, guarda también lo que copias. Comprime, convierte, reduce imágenes y separa las cosas por proyecto. Tus archivos no salen del Mac.</p>${captura({ idioma, nome: 'acoes', alt: 'El menú de acciones de SimpleDrop, con comprimir en ZIP, convertir y reducir a la mitad', legenda: 'Las acciones de SimpleDrop, con un clic derecho.' })}`,
     cuidado: 'No tiene app de iPhone, enlaces para compartir ni automatización. Es nueva, de enero de 2027, y por ahora solo para Mac.',
     fatos: [`${precos.simpledrop}, una vez, hasta 3 Mac`, '7 días de prueba', 'macOS 12 o posterior'],
-    site: '<a href="/simpledrop/">Página de SimpleDrop</a>'
+    site: `<a href="${produto.endereco}">Página de SimpleDrop</a>`
   })}</div>
 
 <h2>Cómo elegir bien</h2>
@@ -302,6 +308,8 @@ export const es = {
   regiao: 'es_ES',
   nome: 'Español',
   base: '/es/simpledrop/articulos/',
+  paginaDoApp: produto.endereco,
+  produto,
   dataEscrita: '1 de enero de 2027',
   interface: {
     pular: 'Saltar al contenido',
@@ -326,5 +334,5 @@ export const es = {
     h1: 'Artículos',
     chamada: 'Guías cortas para manejar archivos en el Mac. Escritas por quienes hacen SimpleDrop.'
   },
-  artigos: [artigoPastas, artigoComparacao, artigoAlternativas]
+  artigos: [artigoPastas, artigoMover, artigoHistorico, artigoComparacao, artigoAlternativas]
 }

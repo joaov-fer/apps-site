@@ -1,8 +1,9 @@
-const IDIOMAS_DO_SITE = ['pt', 'en', 'es']
+const IDIOMAS_DO_SITE = window.IDIOMAS_DA_PAGINA ?? ['pt', 'en', 'es']
 const IDIOMA_RESERVA = 'en'
 const CHAVE_IDIOMA = 'adomn-idioma'
-const NOMES_IDIOMA = { pt: 'PT', en: 'EN', es: 'ES' }
-const LANG_HTML = { pt: 'pt-BR', en: 'en', es: 'es' }
+const NOMES_IDIOMA = { pt: 'PT', en: 'EN', es: 'ES', fr: 'FR', de: 'DE' }
+const LANG_HTML = { pt: 'pt-BR', en: 'en', es: 'es', fr: 'fr', de: 'de' }
+const PAGINAS_DO_SIMPLEDROP = { pt: '/simpledrop/', en: '/en/simpledrop/', es: '/es/simpledrop/', fr: '/fr/simpledrop/', de: '/de/simpledrop/' }
 
 const TEXTOS_COMUNS = {
   en: {
@@ -120,6 +121,13 @@ function traduzirAtributos(dicionario) {
   if (tituloTraduzido !== undefined) trocar(document, 'title', tituloTraduzido)
 }
 
+function apontarParaPaginaDoIdioma(idioma) {
+  for (const ligacao of document.querySelectorAll('a[href]')) {
+    const ehPaginaDoApp = ligacao.host === location.host && ligacao.pathname === PAGINAS_DO_SIMPLEDROP.pt
+    if (ehPaginaDoApp) trocar(ligacao, 'pathname', PAGINAS_DO_SIMPLEDROP[idioma])
+  }
+}
+
 function mostrarSecaoDoIdioma(idioma) {
   const secoes = [...document.querySelectorAll('main > section[lang]')]
   if (secoes.length < 2) return
@@ -153,6 +161,7 @@ function aplicarIdioma(idioma) {
     traduzirNos(document.body, dicionario)
     traduzirAtributos(dicionario)
   }
+  apontarParaPaginaDoIdioma(idioma)
   mostrarSecaoDoIdioma(idioma)
   desenharSeletor(idioma)
   document.dispatchEvent(new CustomEvent('idioma', { detail: idioma }))

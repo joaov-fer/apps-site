@@ -168,28 +168,94 @@ h2 {
   gap: 26px;
 }
 
-.idiomas {
+.idioma-menu {
+  position: relative;
+}
+
+.idioma-menu summary {
   display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  padding: 0 12px;
+  border-radius: 10px;
+  list-style: none;
+  cursor: pointer;
 }
 
-.idiomas button {
-  padding: 8px;
-  border: 0;
-  border-radius: 8px;
-  background: none;
-  font-size: 15px;
-  font-weight: 500;
+.idioma-sigla {
+  display: none;
 }
 
-.idiomas button:hover {
+.idioma-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.idioma-menu summary::after {
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid;
+  border-bottom: 2px solid;
+  rotate: 45deg;
+  translate: 0 -2px;
+  content: "";
+}
+
+.idioma-menu summary:hover,
+.idioma-menu[open] summary {
   background: rgba(0, 0, 0, 0.08);
 }
 
-.idiomas button[aria-current] {
+.idioma-menu ul {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 170px;
+  padding: 6px;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1), 0 16px 40px rgba(0, 0, 0, 0.18);
+}
+
+.idioma-menu a {
+  display: block;
+  padding: 10px 14px;
+  border-radius: 9px;
+}
+
+.idioma-menu a:hover {
+  background: var(--mesa);
+}
+
+.idioma-menu a[aria-current] {
   font-weight: 800;
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 5px;
+}
+
+.convite-de-idioma {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.1), 0 16px 40px rgba(0, 0, 0, 0.18);
+  font-size: 16px;
+  font-weight: 650;
+}
+
+.convite-de-idioma a {
+  padding: 13px 4px 13px 18px;
+  text-underline-offset: 4px;
+}
+
+.convite-de-idioma button {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: none;
+  font-size: 22px;
 }
 
 .botao {
@@ -257,7 +323,9 @@ h2 {
   font-size: clamp(44px, 16.2cqi, 104px);
 }
 
-.abertura:lang(es) h1 {
+.abertura:lang(es) h1,
+.abertura:lang(de) h1,
+.abertura:lang(fr) h1 {
   font-size: clamp(44px, 13.9cqi, 104px);
 }
 
@@ -952,16 +1020,49 @@ body:has(.aviso.visivel) .dica {
     font-size: 17px;
   }
 
-  .idiomas button {
-    padding: 8px 5px;
-  }
-
   .barra .botao {
     padding: 0 13px;
   }
 
   .cartao {
     border-radius: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .idioma-nome {
+    display: none;
+  }
+
+  .idioma-sigla {
+    display: inline;
+  }
+
+  .abertura:lang(de) h1 {
+    font-size: 10.4vw;
+  }
+}
+
+@media (max-width: 360px) {
+  .barra {
+    gap: 8px;
+  }
+
+  .marca {
+    font-size: 0;
+  }
+
+  .cabe figure {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cabe .coisa,
+  .site-falso {
+    max-width: 100%;
+  }
+
+  .privacidade h2 {
+    font-size: 32px;
   }
 }
 

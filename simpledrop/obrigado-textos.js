@@ -1,3 +1,5 @@
+window.IDIOMAS_DA_PAGINA = ['pt', 'en', 'es', 'fr', 'de']
+
 window.TEXTOS_DA_PAGINA = {
   en: {
     'SimpleDrop · Sua licença': 'SimpleDrop · Your license',
@@ -36,5 +38,45 @@ window.TEXTOS_DA_PAGINA = {
     'Esta compra foi reembolsada ou contestada, e a chave não vale mais.': 'Esta compra fue reembolsada o disputada, y la clave ya no vale.',
     'Não encontramos sua compra': 'No encontramos tu compra',
     'Atualize a página. Se continuar, escreva para <a href="mailto:suporte@adomn.pro">suporte@adomn.pro</a> com o recibo do pagamento.': 'Actualiza la página. Si continúa, escribe a <a href="mailto:suporte@adomn.pro">suporte@adomn.pro</a> con el recibo del pago.'
+  },
+  fr: {
+    'SimpleDrop · Sua licença': 'SimpleDrop · Votre licence',
+    'Suporte': 'Assistance',
+    'Buscando sua licença…': 'Recherche de votre licence…',
+    'Obrigado por comprar!': 'Merci pour votre achat !',
+    'Esta é a sua chave. Guarde em um lugar seguro: ela vale em até 3 computadores.': 'Voici votre clé. Gardez-la en lieu sûr : elle marche sur 3 ordinateurs au maximum.',
+    'Copiar': 'Copier',
+    'Chave copiada.': 'Clé copiée.',
+    '1. Baixe o SimpleDrop': '1. Téléchargez SimpleDrop',
+    'Baixar para Mac': 'Télécharger pour Mac',
+    '2. Cole a chave': '2. Collez la clé',
+    'Clique no ícone do SimpleDrop na barra de menus, escolha “Licença…” e cole a chave.': 'Cliquez sur l’icône de SimpleDrop dans la barre des menus, choisissez « Licence… » et collez la clé.',
+    'Você também recebe um recibo por e-mail com o link desta página, para ver a chave de novo.': 'Vous recevez aussi un reçu par e-mail avec le lien de cette page, pour revoir la clé.',
+    'Pagamento em processamento': 'Paiement en cours',
+    'Ainda não recebemos a confirmação do pagamento. Esta página se atualiza sozinha.': 'Nous n’avons pas encore reçu la confirmation du paiement. Cette page se met à jour toute seule.',
+    'Licença cancelada': 'Licence annulée',
+    'Esta compra foi reembolsada ou contestada, e a chave não vale mais.': 'Cet achat a été remboursé ou contesté, et la clé n’est plus valable.',
+    'Não encontramos sua compra': 'Nous n’avons pas trouvé votre achat',
+    'Atualize a página. Se continuar, escreva para <a href="mailto:suporte@adomn.pro">suporte@adomn.pro</a> com o recibo do pagamento.': 'Actualisez la page. Si le problème continue, écrivez à <a href="mailto:suporte@adomn.pro">suporte@adomn.pro</a> avec le reçu du paiement.'
+  },
+  de: {
+    'SimpleDrop · Sua licença': 'SimpleDrop · Deine Lizenz',
+    'Suporte': 'Hilfe',
+    'Buscando sua licença…': 'Deine Lizenz wird gesucht…',
+    'Obrigado por comprar!': 'Danke für deinen Kauf!',
+    'Esta é a sua chave. Guarde em um lugar seguro: ela vale em até 3 computadores.': 'Das ist dein Schlüssel. Bewahre ihn sicher auf: Er gilt für bis zu 3 Computer.',
+    'Copiar': 'Kopieren',
+    'Chave copiada.': 'Schlüssel kopiert.',
+    '1. Baixe o SimpleDrop': '1. SimpleDrop laden',
+    'Baixar para Mac': 'Für den Mac laden',
+    '2. Cole a chave': '2. Schlüssel einsetzen',
+    'Clique no ícone do SimpleDrop na barra de menus, escolha “Licença…” e cole a chave.': 'Klick auf das Symbol von SimpleDrop in der Menüleiste, wähle „Lizenz…“ und setz den Schlüssel ein.',
+    'Você também recebe um recibo por e-mail com o link desta página, para ver a chave de novo.': 'Du bekommst auch einen Beleg per E-Mail mit dem Link zu dieser Seite, um den Schlüssel wiederzufinden.',
+    'Pagamento em processamento': 'Zahlung wird bearbeitet',
+    'Ainda não recebemos a confirmação do pagamento. Esta página se atualiza sozinha.': 'Wir haben noch keine Bestätigung der Zahlung. Diese Seite aktualisiert sich von selbst.',
+    'Licença cancelada': 'Lizenz gesperrt',
+    'Esta compra foi reembolsada ou contestada, e a chave não vale mais.': 'Dieser Kauf wurde erstattet oder angefochten, und der Schlüssel gilt nicht mehr.',
+    'Não encontramos sua compra': 'Wir haben deinen Kauf nicht gefunden',
+    'Atualize a página. Se continuar, escreva para <a href="mailto:suporte@adomn.pro">suporte@adomn.pro</a> com o recibo do pagamento.': 'Lade die Seite neu. Wenn das nicht hilft, schreib an <a href="mailto:suporte@adomn.pro">suporte@adomn.pro</a> mit dem Zahlungsbeleg.'
   }
 }

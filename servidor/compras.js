@@ -3,8 +3,9 @@ import { buscarPorPedido, buscarPorSessao, emitirLicenca, revogarPorPagamento } 
 
 const PRODUTO = 'simpledrop'
 const PRECOS = { brl: 4990, usd: 999 }
-const IDIOMAS_DO_STRIPE = { pt: 'pt-BR', en: 'en', es: 'es' }
-const AVISOS_DA_CHAVE = { pt: 'Sua chave está aqui', en: 'Your key is here', es: 'Tu clave está aquí' }
+const IDIOMAS_DO_STRIPE = { pt: 'pt-BR', en: 'en', es: 'es', fr: 'fr', de: 'de' }
+const AVISOS_DA_CHAVE = { pt: 'Sua chave está aqui', en: 'Your key is here', es: 'Tu clave está aquí', fr: 'Votre clé est ici', de: 'Dein Schlüssel ist hier' }
+const PAGINAS_DE_VENDA = { pt: '/simpledrop/', en: '/en/simpledrop/', es: '/es/simpledrop/', fr: '/fr/simpledrop/', de: '/de/simpledrop/' }
 const AVISOS_DE_PAGAMENTO = ['checkout.session.completed', 'checkout.session.async_payment_succeeded']
 
 function responder(dados, status = 200) {
@@ -14,6 +15,7 @@ function responder(dados, status = 200) {
 
 function camposDaSessao({ origem, pedido, moeda, idioma }) {
   const pagina = `${origem}/simpledrop/obrigado`
+  const paginaDeVenda = PAGINAS_DE_VENDA[idioma] ?? PAGINAS_DE_VENDA.pt
   const avisoDaChave = AVISOS_DA_CHAVE[idioma] ?? AVISOS_DA_CHAVE.en
   return {
     mode: 'payment',
@@ -26,7 +28,7 @@ function camposDaSessao({ origem, pedido, moeda, idioma }) {
     'metadata[pedido]': pedido,
     'payment_intent_data[description]': `SimpleDrop · ${avisoDaChave}: ${pagina}?pedido=${pedido}`,
     success_url: `${pagina}?compra={CHECKOUT_SESSION_ID}`,
-    cancel_url: `${origem}/simpledrop/#preco`
+    cancel_url: `${origem}${paginaDeVenda}#preco`
   }
 }
 

@@ -1,10 +1,11 @@
 import { aviso, captura, dica, escolhas, fichaDoApp, janelaDoFinder, passos, perguntas, resposta, tabela } from '../blocos.mjs'
+import { ENDERECOS, PRECOS } from './comuns.mjs'
+import { artigoHistorico, artigoMover } from './copiar/fr.mjs'
+import { fr as produto } from './produto/fr.mjs'
 
 const idioma = 'fr'
-const precos = { simpledrop: '9,99 $ US', dropover: '8,99 €', yoink: '9,99 €', unclutter: '32,99 €', dockside: '5,99 $ US', dropzone: '35 $ US' }
-const pastas = '/fr/simpledrop/articles/selectionner-fichiers-dossiers-differents-mac/'
-const comparacao = '/fr/simpledrop/articles/dropover-ou-yoink/'
-const alternativas = '/fr/simpledrop/articles/alternatives-a-dropover/'
+const precos = PRECOS.fr
+const { pastas, comparacao, alternativas } = ENDERECOS.fr
 
 const artigoPastas = {
   chave: 'pastas',
@@ -140,7 +141,7 @@ ${tabela({
       ['Étagères', 'Plusieurs, avec un nom et une couleur', 'Une seule, qui regroupe les fichiers en piles'],
       ['Actions', 'ZIP, réduire et convertir des images, extraire du texte, PDF', 'Sa page n’en parle pas'],
       ['Partage par lien', 'Oui, avec son propre cloud, iCloud, Dropbox, Google Drive et d’autres', 'Sa page n’en parle pas'],
-      ['Historique de ce que vous copiez', 'Sa page n’en parle pas', 'Oui'],
+      ['Historique de ce que vous copiez', 'Nous ne l’avons pas trouvé sur son site. Il colle la dernière copie et rouvre les étagères récentes', 'Oui. Il laisse de côté les gestionnaires de mots de passe'],
       ['iPhone et iPad', 'Sa page n’en parle pas', 'Oui, avec une app à part'],
       ['Automatisation', 'Raccourcis d’Apple, scripts et dossiers surveillés', 'Raccourcis d’Apple']
     ]
@@ -166,9 +167,14 @@ ${escolhas([
   ])}
 
 <h2>Et SimpleDrop ?</h2>
-<p>C’est la nôtre. Elle se tient au bord, comme Yoink, et elle compresse, convertit et réduit des images, comme Dropover. Vous pouvez aussi parcourir les dossiers du Mac dans l’étagère et chercher dans les textes gardés.</p>
+<p>C’est la nôtre. Elle réunit trois choses dans le même panneau : l’étagère, l’historique de ce que vous copiez et les dossiers du Mac. Elle se tient au bord, comme Yoink. Avec un raccourci, elle s’ouvre au milieu de l’écran, prête à chercher.</p>
+<ul>
+<li><b>Historique :</b> il est désactivé au départ. Si vous l’activez, il garde les textes ou tout ce que vous copiez. Ce que votre gestionnaire de mots de passe marque comme mot de passe est laissé de côté, comme dans Yoink. Sur le site de Dropover, nous n’avons pas trouvé d’historique automatique.</li>
+<li><b>Dossiers :</b> vous ouvrez, cherchez, déplacez, renommez et supprimez des fichiers sans quitter l’étagère. Nous ne l’avons pas trouvé sur les sites de Dropover et de Yoink. Dropover copie et déplace vers les dossiers que vous utilisez le plus.</li>
+<li><b>Actions :</b> elle compresse en ZIP, convertit et réduit des images, comme Dropover.</li>
+</ul>
 ${captura({ idioma, nome: 'pastas', alt: 'SimpleDrop avec le dossier Téléchargements ouvert et trois fichiers sélectionnés', legenda: 'Dans SimpleDrop, les dossiers du Mac s’ouvrent dans l’étagère.' })}
-<p><b>Ce qu’elle n’a pas :</b> une app iPhone, le partage par lien et l’automatisation. Si vous en avez besoin, prenez une des deux autres. Elle est aussi toute nouvelle : elle est sortie en janvier 2027, et les autres existent depuis des années.</p>
+<p><b>Ce qu’elle n’a pas :</b> une app iPhone, le partage par lien, la lecture du texte dans les images, les dossiers surveillés et l’automatisation. Dropover fait presque tout cela, et Yoink a l’app iPhone. Si vous en avez besoin, prenez l’une des deux. Elle est aussi toute nouvelle : elle est sortie en janvier 2027, et les autres existent depuis des années.</p>
 <p>Elle coûte ${precos.simpledrop}, une fois, pour 3 Mac au maximum, avec 7 jours d’essai. Elle marche avec macOS 12 ou plus récent.</p>
 
 <h2>Notre conseil</h2>
@@ -277,10 +283,10 @@ ${tabela({
 <div id="simpledrop">${fichaDoApp({
     nome: 'SimpleDrop',
     para: 'Pour avoir l’étagère et les dossiers du Mac au même endroit.',
-    texto: `<p>Vous glissez jusqu’au bord et vous déposez. Elle s’ouvre aussi avec un raccourci, au milieu de l’écran, avec une recherche. Elle compresse, convertit, réduit des images et sépare vos projets. Vos fichiers ne quittent pas le Mac.</p>${captura({ idioma, nome: 'acoes', alt: 'Le menu d’actions de SimpleDrop, avec compresser en ZIP, convertir et réduire de moitié', legenda: 'Les actions de SimpleDrop, en un clic droit.' })}`,
+    texto: `<p>Vous glissez jusqu’au bord et vous déposez. Elle s’ouvre aussi avec un raccourci, au milieu de l’écran, avec une recherche. Si vous activez l’option, elle garde aussi ce que vous copiez. Elle compresse, convertit, réduit des images et sépare vos projets. Vos fichiers ne quittent pas le Mac.</p>${captura({ idioma, nome: 'acoes', alt: 'Le menu d’actions de SimpleDrop, avec compresser en ZIP, convertir et réduire de moitié', legenda: 'Les actions de SimpleDrop, en un clic droit.' })}`,
     cuidado: 'Elle n’a pas d’app iPhone, de partage par lien ni d’automatisation. Elle est nouvelle, de janvier 2027, et seulement sur Mac pour l’instant.',
     fatos: [`${precos.simpledrop}, une fois, jusqu’à 3 Mac`, '7 jours d’essai', 'macOS 12 ou plus récent'],
-    site: '<a href="/simpledrop/">Page de SimpleDrop (en anglais)</a>'
+    site: `<a href="${produto.endereco}">Page de SimpleDrop</a>`
   })}</div>
 
 <h2>Comment bien choisir</h2>
@@ -301,6 +307,8 @@ export const fr = {
   regiao: 'fr_FR',
   nome: 'Français',
   base: '/fr/simpledrop/articles/',
+  paginaDoApp: produto.endereco,
+  produto,
   dataEscrita: '1er janvier 2027',
   interface: {
     pular: 'Aller au contenu',
@@ -309,7 +317,7 @@ export const fr = {
     trilha: 'Vous êtes dans',
     baixar: 'Essayer 7 jours gratuits',
     baixarCurto: 'Essai gratuit',
-    conhecer: 'Voir comment ça marche (en anglais)',
+    conhecer: 'Voir comment ça marche',
     assinatura: 'Par <b>ADOMN SOFTWARE</b>, qui fait SimpleDrop',
     conferido: 'Vérifié le',
     final: 'Votre Mac peut avoir une poche.',
@@ -325,5 +333,5 @@ export const fr = {
     h1: 'Articles',
     chamada: 'Des guides courts pour gérer vos fichiers sur Mac. Écrits par ceux qui font SimpleDrop.'
   },
-  artigos: [artigoPastas, artigoComparacao, artigoAlternativas]
+  artigos: [artigoPastas, artigoMover, artigoHistorico, artigoComparacao, artigoAlternativas]
 }

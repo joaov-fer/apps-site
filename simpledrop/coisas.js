@@ -1,22 +1,22 @@
-const PASTA_DOS_OBJETOS = 'media/objetos/'
+const PASTA_DOS_OBJETOS = '/simpledrop/media/objetos/'
 const TIPO_TEXTO = 'texto'
 const TIPO_LINK = 'link'
 const TIPO_FOLHA = 'folha'
 
 const COISAS = {
-  praia: { tipo: 'foto', etiqueta: 'JPG', imagem: 'praia.svg', nome: { pt: 'Praia.jpg', en: 'Beach.jpg', es: 'Playa.jpg' } },
-  contrato: { tipo: TIPO_FOLHA, etiqueta: 'PDF', imagem: 'contrato.svg', nome: { pt: 'Contrato.pdf', en: 'Contract.pdf', es: 'Contrato.pdf' } },
-  demo: { tipo: 'foto', etiqueta: 'MOV', imagem: 'demo.svg', nome: { pt: 'Demo.mov', en: 'Demo.mov', es: 'Demo.mov' } },
-  recado: { tipo: TIPO_TEXTO, nome: { pt: 'Reunião às 15h, levar os mockups', en: 'Meeting at 3 pm, bring the mockups', es: 'Reunión a las 15 h, llevar los mockups' } },
-  'por-do-sol': { tipo: 'foto', etiqueta: 'JPG', imagem: 'por-do-sol.svg', nome: { pt: 'Pôr do sol.jpg', en: 'Sunset.jpg', es: 'Atardecer.jpg' } },
-  endereco: { tipo: TIPO_TEXTO, nome: { pt: 'Rua das Acácias, 120, sala 4', en: '120 Acacia Street, suite 4', es: 'Calle de las Acacias 120, oficina 4' } },
-  link: { tipo: TIPO_LINK, nome: { pt: 'example.com/brief', en: 'example.com/brief', es: 'example.com/brief' } },
-  orcamento: { tipo: TIPO_FOLHA, etiqueta: 'XLSX', imagem: 'orcamento.svg', nome: { pt: 'Orçamento.xlsx', en: 'Budget.xlsx', es: 'Presupuesto.xlsx' } },
-  montanhas: { tipo: 'foto', etiqueta: 'JPG', imagem: 'montanhas.svg', nome: { pt: 'Montanhas.jpg', en: 'Mountains.jpg', es: 'Montañas.jpg' } },
-  cidade: { tipo: 'foto', etiqueta: 'JPG', imagem: 'cidade.svg', nome: { pt: 'Cidade.jpg', en: 'City.jpg', es: 'Ciudad.jpg' } },
-  captura: { tipo: 'foto', etiqueta: 'PNG', imagem: 'captura.svg', nome: { pt: 'Captura.png', en: 'Screenshot.png', es: 'Captura.png' } },
-  fotos: { tipo: 'pilha', partes: ['montanhas', 'captura', 'cidade'], nome: { pt: '3 fotos', en: '3 photos', es: '3 fotos' } },
-  copiado: { tipo: TIPO_TEXTO, nome: { pt: 'Pedido nº 4821', en: 'Order no. 4821', es: 'Pedido n.º 4821' } }
+  praia: { tipo: 'foto', etiqueta: 'JPG', imagem: 'praia.svg', nome: { pt: 'Praia.jpg', en: 'Beach.jpg', es: 'Playa.jpg', fr: 'Plage.jpg', de: 'Strand.jpg' } },
+  contrato: { tipo: TIPO_FOLHA, etiqueta: 'PDF', imagem: 'contrato.svg', nome: { pt: 'Contrato.pdf', en: 'Contract.pdf', es: 'Contrato.pdf', fr: 'Contrat.pdf', de: 'Vertrag.pdf' } },
+  demo: { tipo: 'foto', etiqueta: 'MOV', imagem: 'demo.svg', nome: { pt: 'Demo.mov', en: 'Demo.mov', es: 'Demo.mov', fr: 'Demo.mov', de: 'Demo.mov' } },
+  recado: { tipo: TIPO_TEXTO, nome: { pt: 'Reunião às 15h, levar os mockups', en: 'Meeting at 3 pm, bring the mockups', es: 'Reunión a las 15 h, llevar los mockups', fr: 'Réunion à 15 h, apporter les maquettes', de: 'Besprechung um 15 Uhr, Entwürfe mitbringen' } },
+  'por-do-sol': { tipo: 'foto', etiqueta: 'JPG', imagem: 'por-do-sol.svg', nome: { pt: 'Pôr do sol.jpg', en: 'Sunset.jpg', es: 'Atardecer.jpg', fr: 'Coucher de soleil.jpg', de: 'Sonnenuntergang.jpg' } },
+  endereco: { tipo: TIPO_TEXTO, nome: { pt: 'Rua das Acácias, 120, sala 4', en: '120 Acacia Street, suite 4', es: 'Calle de las Acacias 120, oficina 4', fr: '120 rue des Acacias, bureau 4', de: 'Akazienweg 120, Büro 4' } },
+  link: { tipo: TIPO_LINK, nome: { pt: 'example.com/brief', en: 'example.com/brief', es: 'example.com/brief', fr: 'example.com/brief', de: 'example.com/brief' } },
+  orcamento: { tipo: TIPO_FOLHA, etiqueta: 'XLSX', imagem: 'orcamento.svg', nome: { pt: 'Orçamento.xlsx', en: 'Budget.xlsx', es: 'Presupuesto.xlsx', fr: 'Budget.xlsx', de: 'Budget.xlsx' } },
+  montanhas: { tipo: 'foto', etiqueta: 'JPG', imagem: 'montanhas.svg', nome: { pt: 'Montanhas.jpg', en: 'Mountains.jpg', es: 'Montañas.jpg', fr: 'Montagnes.jpg', de: 'Berge.jpg' } },
+  cidade: { tipo: 'foto', etiqueta: 'JPG', imagem: 'cidade.svg', nome: { pt: 'Cidade.jpg', en: 'City.jpg', es: 'Ciudad.jpg', fr: 'Ville.jpg', de: 'Stadt.jpg' } },
+  captura: { tipo: 'foto', etiqueta: 'PNG', imagem: 'captura.svg', nome: { pt: 'Captura.png', en: 'Screenshot.png', es: 'Captura.png', fr: 'Capture.png', de: 'Bildschirmfoto.png' } },
+  fotos: { tipo: 'pilha', partes: ['montanhas', 'captura', 'cidade'], nome: { pt: '3 fotos', en: '3 photos', es: '3 fotos', fr: '3 photos', de: '3 Fotos' } },
+  copiado: { tipo: TIPO_TEXTO, nome: { pt: 'Pedido nº 4821', en: 'Order no. 4821', es: 'Pedido n.º 4821', fr: 'Commande n° 4821', de: 'Bestellung Nr. 4821' } }
 }
 
 function idiomaDaPagina() {

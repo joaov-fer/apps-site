@@ -5,16 +5,57 @@
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
-    <loc>https://adomn.pro/simpledrop/</loc>
-    <lastmod>2027-01-01</lastmod>
-  </url>
-  <url>
     <loc>https://adomn.pro/simpledrop/suporte</loc>
     <lastmod>2027-01-01</lastmod>
   </url>
   <url>
     <loc>https://adomn.pro/simpledrop/privacidade</loc>
     <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://adomn.pro/simpledrop/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://adomn.pro/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adomn.pro/en/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/"/>
+  </url>
+  <url>
+    <loc>https://adomn.pro/en/simpledrop/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://adomn.pro/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adomn.pro/en/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/"/>
+  </url>
+  <url>
+    <loc>https://adomn.pro/es/simpledrop/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://adomn.pro/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adomn.pro/en/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/"/>
+  </url>
+  <url>
+    <loc>https://adomn.pro/fr/simpledrop/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://adomn.pro/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adomn.pro/en/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/"/>
+  </url>
+  <url>
+    <loc>https://adomn.pro/de/simpledrop/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://adomn.pro/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adomn.pro/en/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/"/>
   </url>
   <url>
     <loc>https://adomn.pro/simpledrop/artigos/</loc>
@@ -33,6 +74,24 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/articulos/seleccionar-archivos-de-carpetas-diferentes-mac/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/articles/selectionner-fichiers-dossiers-differents-mac/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/artikel/dateien-aus-verschiedenen-ordnern-auswaehlen-mac/"/>
+  </url>
+  <url>
+    <loc>https://adomn.pro/simpledrop/artigos/recortar-e-colar-arquivos-no-mac/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://adomn.pro/simpledrop/artigos/recortar-e-colar-arquivos-no-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adomn.pro/en/simpledrop/articles/cut-and-paste-files-on-mac/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/articulos/cortar-y-pegar-archivos-en-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/articles/couper-coller-fichiers-sur-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/artikel/dateien-ausschneiden-und-einfuegen-am-mac/"/>
+  </url>
+  <url>
+    <loc>https://adomn.pro/simpledrop/artigos/historico-da-area-de-transferencia-no-mac/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://adomn.pro/simpledrop/artigos/historico-da-area-de-transferencia-no-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adomn.pro/en/simpledrop/articles/clipboard-history-on-mac/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/articulos/historial-del-portapapeles-en-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/articles/historique-du-presse-papiers-sur-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/artikel/verlauf-der-zwischenablage-am-mac/"/>
   </url>
   <url>
     <loc>https://adomn.pro/simpledrop/artigos/dropover-ou-yoink/</loc>
@@ -71,6 +130,24 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/artikel/dateien-aus-verschiedenen-ordnern-auswaehlen-mac/"/>
   </url>
   <url>
+    <loc>https://adomn.pro/en/simpledrop/articles/cut-and-paste-files-on-mac/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://adomn.pro/simpledrop/artigos/recortar-e-colar-arquivos-no-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adomn.pro/en/simpledrop/articles/cut-and-paste-files-on-mac/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/articulos/cortar-y-pegar-archivos-en-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/articles/couper-coller-fichiers-sur-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/artikel/dateien-ausschneiden-und-einfuegen-am-mac/"/>
+  </url>
+  <url>
+    <loc>https://adomn.pro/en/simpledrop/articles/clipboard-history-on-mac/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://adomn.pro/simpledrop/artigos/historico-da-area-de-transferencia-no-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adomn.pro/en/simpledrop/articles/clipboard-history-on-mac/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/articulos/historial-del-portapapeles-en-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/articles/historique-du-presse-papiers-sur-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/artikel/verlauf-der-zwischenablage-am-mac/"/>
+  </url>
+  <url>
     <loc>https://adomn.pro/en/simpledrop/articles/dropover-vs-yoink/</loc>
     <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://adomn.pro/simpledrop/artigos/dropover-ou-yoink/"/>
@@ -105,6 +182,24 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/articulos/seleccionar-archivos-de-carpetas-diferentes-mac/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/articles/selectionner-fichiers-dossiers-differents-mac/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/artikel/dateien-aus-verschiedenen-ordnern-auswaehlen-mac/"/>
+  </url>
+  <url>
+    <loc>https://adomn.pro/es/simpledrop/articulos/cortar-y-pegar-archivos-en-mac/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://adomn.pro/simpledrop/artigos/recortar-e-colar-arquivos-no-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adomn.pro/en/simpledrop/articles/cut-and-paste-files-on-mac/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/articulos/cortar-y-pegar-archivos-en-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/articles/couper-coller-fichiers-sur-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/artikel/dateien-ausschneiden-und-einfuegen-am-mac/"/>
+  </url>
+  <url>
+    <loc>https://adomn.pro/es/simpledrop/articulos/historial-del-portapapeles-en-mac/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://adomn.pro/simpledrop/artigos/historico-da-area-de-transferencia-no-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adomn.pro/en/simpledrop/articles/clipboard-history-on-mac/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/articulos/historial-del-portapapeles-en-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/articles/historique-du-presse-papiers-sur-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/artikel/verlauf-der-zwischenablage-am-mac/"/>
   </url>
   <url>
     <loc>https://adomn.pro/es/simpledrop/articulos/dropover-o-yoink/</loc>
@@ -143,6 +238,24 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/artikel/dateien-aus-verschiedenen-ordnern-auswaehlen-mac/"/>
   </url>
   <url>
+    <loc>https://adomn.pro/fr/simpledrop/articles/couper-coller-fichiers-sur-mac/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://adomn.pro/simpledrop/artigos/recortar-e-colar-arquivos-no-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adomn.pro/en/simpledrop/articles/cut-and-paste-files-on-mac/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/articulos/cortar-y-pegar-archivos-en-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/articles/couper-coller-fichiers-sur-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/artikel/dateien-ausschneiden-und-einfuegen-am-mac/"/>
+  </url>
+  <url>
+    <loc>https://adomn.pro/fr/simpledrop/articles/historique-du-presse-papiers-sur-mac/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://adomn.pro/simpledrop/artigos/historico-da-area-de-transferencia-no-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adomn.pro/en/simpledrop/articles/clipboard-history-on-mac/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/articulos/historial-del-portapapeles-en-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/articles/historique-du-presse-papiers-sur-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/artikel/verlauf-der-zwischenablage-am-mac/"/>
+  </url>
+  <url>
     <loc>https://adomn.pro/fr/simpledrop/articles/dropover-ou-yoink/</loc>
     <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://adomn.pro/simpledrop/artigos/dropover-ou-yoink/"/>
@@ -177,6 +290,24 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/articulos/seleccionar-archivos-de-carpetas-diferentes-mac/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/articles/selectionner-fichiers-dossiers-differents-mac/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/artikel/dateien-aus-verschiedenen-ordnern-auswaehlen-mac/"/>
+  </url>
+  <url>
+    <loc>https://adomn.pro/de/simpledrop/artikel/dateien-ausschneiden-und-einfuegen-am-mac/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://adomn.pro/simpledrop/artigos/recortar-e-colar-arquivos-no-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adomn.pro/en/simpledrop/articles/cut-and-paste-files-on-mac/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/articulos/cortar-y-pegar-archivos-en-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/articles/couper-coller-fichiers-sur-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/artikel/dateien-ausschneiden-und-einfuegen-am-mac/"/>
+  </url>
+  <url>
+    <loc>https://adomn.pro/de/simpledrop/artikel/verlauf-der-zwischenablage-am-mac/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://adomn.pro/simpledrop/artigos/historico-da-area-de-transferencia-no-mac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://adomn.pro/en/simpledrop/articles/clipboard-history-on-mac/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://adomn.pro/es/simpledrop/articulos/historial-del-portapapeles-en-mac/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://adomn.pro/fr/simpledrop/articles/historique-du-presse-papiers-sur-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://adomn.pro/de/simpledrop/artikel/verlauf-der-zwischenablage-am-mac/"/>
   </url>
   <url>
     <loc>https://adomn.pro/de/simpledrop/artikel/dropover-oder-yoink/</loc>

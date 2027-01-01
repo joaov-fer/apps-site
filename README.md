@@ -4,7 +4,9 @@ Página principal com todos os apps e uma página de produto para cada um.
 
 - `index.html`: página principal, com um bloco por app.
 - `assets/`: estilos e scripts comuns (`site.css`, `reveal.js`), ícones dos apps.
-- `simpledrop/`: página do SimpleDrop, com uma bandeja que funciona na própria página (`bolso.js` e `atalho.js`), os textos em `textos.js` e as imagens e vídeos em `media/`.
+- `simpledrop/`: página do SimpleDrop em português, com uma bandeja que funciona na própria página (`bolso.js` e `atalho.js`) e as imagens e vídeos em `media/`.
+- `en/`, `es/`, `fr/` e `de/`: a página do SimpleDrop e os artigos nos outros idiomas.
+- `gerador/`: os textos e o programa que monta a página do SimpleDrop, os artigos e o `sitemap.xml`.
 
 ## Novo app
 
@@ -63,11 +65,23 @@ A tabela foi criada uma vez só:
 npx wrangler d1 execute adomn-licencas --remote --file servidor/esquema-visitas.sql
 ```
 
-## Artigos
+## Página de venda e artigos
 
-Os artigos existem em cinco idiomas, cada um com o seu endereço: `/simpledrop/artigos/` (português), `/en/simpledrop/articles/`, `/es/simpledrop/articulos/`, `/fr/simpledrop/articles/` e `/de/simpledrop/artikel/`.
+Existem em cinco idiomas, cada um com o seu endereço:
 
-O HTML deles e o `sitemap.xml` são gerados. Para mudar um texto ou um preço, editar `gerador/textos/<idioma>.mjs` e rodar:
+| Idioma | Página de venda | Artigos |
+| --- | --- | --- |
+| Português | `/simpledrop/` | `/simpledrop/artigos/` |
+| Inglês | `/en/simpledrop/` | `/en/simpledrop/articles/` |
+| Espanhol | `/es/simpledrop/` | `/es/simpledrop/articulos/` |
+| Francês | `/fr/simpledrop/` | `/fr/simpledrop/articles/` |
+| Alemão | `/de/simpledrop/` | `/de/simpledrop/artikel/` |
+
+O HTML dessas páginas e o `sitemap.xml` são gerados: não editar `simpledrop/index.html` nem as páginas dos artigos à mão. Para mudar um texto ou um preço, editar os arquivos abaixo e rodar o gerador:
+
+- `gerador/textos/produto/<idioma>.mjs`: página de venda.
+- `gerador/textos/<idioma>.mjs` e `gerador/textos/copiar/<idioma>.mjs`: artigos.
+- `gerador/textos/comuns.mjs`: preços citados nos artigos e endereços dos artigos.
 
 ```bash
 node gerador/gerar.mjs
@@ -75,14 +89,16 @@ node gerador/gerar.mjs
 
 Depois, commitar os textos e as páginas geradas juntos. A pasta `gerador/` não vai para o ar.
 
-- Os preços ficam em `precos`, no começo de cada arquivo de texto. Ao conferir os preços de novo, trocar também a data nos textos e em `gerador/site.mjs`.
-- Artigo novo: criar o objeto nos cinco arquivos, com a mesma `chave`, e pôr na lista `artigos`.
-- Imagem de compartilhamento: `simpledrop/media/artigos/<idioma>-<chave>.jpg`, em 1200×630.
-- O visual está em `simpledrop/artigo.css`, por cima do `product.css`.
+- Ao conferir os preços de novo, trocar também a data nos textos e em `gerador/site.mjs`.
+- Artigo novo: criar o objeto nos cinco idiomas, com a mesma `chave`, pôr na lista `artigos` e dar uma cor a `.cartao-<chave>` em `simpledrop/artigo.css`.
+- Imagem de compartilhamento: `simpledrop/media/artigos/<idioma>-<chave>.jpg`, em 1200×630. A da página de venda usa a chave `produto`.
+- O visual dos artigos está em `simpledrop/artigo.css`, por cima do `product.css`.
 
 ## Idiomas
 
-`assets/i18n.js` abre cada página no idioma do navegador (pt, es; o resto em inglês) e põe o seletor PT · EN · ES no menu (`<div class="idiomas" data-idiomas></div>`). O HTML fica em português; cada página tem um `textos.js` com o inglês e o espanhol, indexado pelo texto em português. Páginas de suporte, privacidade e termos têm uma `<section lang="...">` por idioma e mostram só a do visitante.
+- **Página de venda e artigos:** um endereço por idioma. O menu de idiomas leva de um para o outro. Quem chega numa página em outro idioma vê um convite para trocar, sem redirecionamento (`simpledrop/idioma.js`).
+- **Página principal, suporte, privacidade, termos e obrigado:** um endereço só. `assets/i18n.js` abre no idioma do navegador e põe o seletor no menu (`<div class="idiomas" data-idiomas></div>`). O HTML fica em português e o `textos.js` da página traz os outros idiomas, indexados pelo texto em português. Suporte, privacidade e termos têm uma `<section lang="...">` por idioma. A página pode dizer quais idiomas tem em `window.IDIOMAS_DA_PAGINA`; a de obrigado tem os cinco.
+- Os links para a página de venda nessas páginas seguem o idioma do visitante.
 
 ## Venda do SimpleDrop
 

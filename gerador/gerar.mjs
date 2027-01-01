@@ -3,6 +3,7 @@ import { dirname, join } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { montarMapa } from './mapa.mjs'
 import { montarPagina } from './pagina.mjs'
+import { montarProduto } from './produto.mjs'
 import { DATA_DOS_ARTIGOS, PAGINAS_SEM_TRADUCAO } from './site.mjs'
 import { de } from './textos/de.mjs'
 import { en } from './textos/en.mjs'
@@ -26,6 +27,13 @@ function traducoesDaPagina(chave) {
   })
 }
 
+function traducoesDoProduto() {
+  return IDIOMAS.map(({ codigo, html, nome, produto }) => {
+    const { endereco, convite, fecharConvite } = produto
+    return { codigo, html, nome, endereco, convite, fecharConvite }
+  })
+}
+
 function gravar(caminho, conteudo) {
   const destino = join(RAIZ, caminho)
   mkdirSync(dirname(destino), { recursive: true })
@@ -33,6 +41,15 @@ function gravar(caminho, conteudo) {
 }
 
 const paginasDoMapa = PAGINAS_SEM_TRADUCAO.map((endereco) => ({ endereco, data: DATA_DOS_ARTIGOS, traducoes: [] }))
+const traducoesDoApp = traducoesDoProduto()
+for (const textos of IDIOMAS) {
+  const { endereco } = textos.produto
+  const imagem = `/simpledrop/media/artigos/${textos.codigo}-produto.jpg`
+  const produto = { ...textos.produto, imagem, traducoes: traducoesDoApp }
+  const html = montarProduto({ textos, produto })
+  gravar(`${endereco}index.html`, html)
+  paginasDoMapa.push({ endereco, data: DATA_DOS_ARTIGOS, traducoes: traducoesDoApp })
+}
 for (const textos of IDIOMAS) {
   for (const base of paginasDoIdioma(textos)) {
     const traducoes = traducoesDaPagina(base.chave)

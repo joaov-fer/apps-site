@@ -1,10 +1,11 @@
 import { aviso, captura, dica, escolhas, fichaDoApp, janelaDoFinder, passos, perguntas, resposta, tabela } from '../blocos.mjs'
+import { ENDERECOS, PRECOS } from './comuns.mjs'
+import { artigoHistorico, artigoMover } from './copiar/de.mjs'
+import { de as produto } from './produto/de.mjs'
 
 const idioma = 'de'
-const precos = { simpledrop: '9,99 US-Dollar', dropover: '8,99 €', yoink: '9,99 €', unclutter: '32,99 €', dockside: '5,99 US-Dollar', dropzone: '35 US-Dollar' }
-const pastas = '/de/simpledrop/artikel/dateien-aus-verschiedenen-ordnern-auswaehlen-mac/'
-const comparacao = '/de/simpledrop/artikel/dropover-oder-yoink/'
-const alternativas = '/de/simpledrop/artikel/dropover-alternativen/'
+const precos = PRECOS.de
+const { pastas, comparacao, alternativas } = ENDERECOS.de
 
 const artigoPastas = {
   chave: 'pastas',
@@ -140,7 +141,7 @@ ${tabela({
       ['Ablagen', 'Mehrere, mit Namen und Farbe', 'Eine, die Dateien zu Stapeln bündelt'],
       ['Aktionen', 'ZIP, Bilder verkleinern und umwandeln, Text auslesen, PDF', 'Auf der Seite nicht erwähnt'],
       ['Per Link teilen', 'Ja, mit eigener Cloud, iCloud, Dropbox, Google Drive und anderen', 'Auf der Seite nicht erwähnt'],
-      ['Verlauf der Zwischenablage', 'Auf der Seite nicht erwähnt', 'Ja'],
+      ['Verlauf der Zwischenablage', 'Auf der Website nicht gefunden. Es setzt die letzte Kopie ein und öffnet frühere Ablagen wieder', 'Ja. Passwortmanager bleiben außen vor'],
       ['iPhone und iPad', 'Auf der Seite nicht erwähnt', 'Ja, mit eigener App'],
       ['Automatisierung', 'Kurzbefehle von Apple, Skripte und überwachte Ordner', 'Kurzbefehle von Apple']
     ]
@@ -166,9 +167,14 @@ ${escolhas([
   ])}
 
 <h2>Und SimpleDrop?</h2>
-<p>Das ist unsere App. Sie sitzt am Rand, wie Yoink, und sie komprimiert, wandelt um und verkleinert Bilder, wie Dropover. Du kannst außerdem die Ordner deines Mac in der Ablage öffnen und in gespeicherten Texten suchen.</p>
+<p>Das ist unsere App. Sie vereint drei Dinge in einem Fenster: die Ablage, einen Verlauf von allem, was du kopierst, und die Ordner deines Mac. Sie sitzt am Rand, wie Yoink. Per Kurzbefehl öffnet sie sich in der Mitte des Bildschirms, bereit zum Suchen.</p>
+<ul>
+<li><b>Verlauf:</b> Er ist am Anfang aus. Wenn du ihn einschaltest, behält er deine Texte oder alles, was du kopierst. Was dein Passwortmanager als Passwort markiert, bleibt außen vor, wie bei Yoink. Auf der Website von Dropover haben wir keinen automatischen Verlauf gefunden.</li>
+<li><b>Ordner:</b> Du öffnest, suchst, bewegst, benennst um und löschst Dateien, ohne die Ablage zu verlassen. Auf den Websites von Dropover und Yoink haben wir das nicht gefunden. Dropover kopiert und bewegt Dateien in die Ordner, die du oft nutzt.</li>
+<li><b>Aktionen:</b> Sie komprimiert als ZIP, wandelt um und verkleinert Bilder, wie Dropover.</li>
+</ul>
 ${captura({ idioma, nome: 'pastas', alt: 'SimpleDrop mit dem Ordner Downloads und drei ausgewählten Dateien', legenda: 'In SimpleDrop öffnen sich die Ordner des Mac in der Ablage.' })}
-<p><b>Was sie nicht hat:</b> eine App fürs iPhone, Teilen per Link und Automatisierung. Wenn du das brauchst, nimm eine der beiden oben. Sie ist auch neu: Sie kam im Januar 2027 heraus, die anderen gibt es seit Jahren.</p>
+<p><b>Was sie nicht hat:</b> eine App fürs iPhone, Teilen per Link, Text aus Bildern lesen, überwachte Ordner und Automatisierung. Dropover kann fast alles davon, und Yoink hat die App fürs iPhone. Wenn du das brauchst, nimm eine der beiden. Sie ist auch neu: Sie kam im Januar 2027 heraus, die anderen gibt es seit Jahren.</p>
 <p>Sie kostet ${precos.simpledrop}, einmalig, für bis zu 3 Macs, mit 7 Tagen zum Testen. Sie läuft ab macOS 12.</p>
 
 <h2>Unser Rat</h2>
@@ -277,10 +283,10 @@ ${tabela({
 <div id="simpledrop">${fichaDoApp({
     nome: 'SimpleDrop',
     para: 'Für die Ablage und die Ordner des Mac an einem Ort.',
-    texto: `<p>Du ziehst an den Rand und lässt los. Sie öffnet sich auch per Kurzbefehl, in der Mitte des Bildschirms, mit Suche. Sie komprimiert, wandelt um, verkleinert Bilder und trennt deine Projekte. Deine Dateien verlassen den Mac nicht.</p>${captura({ idioma, nome: 'acoes', alt: 'Das Aktionsmenü von SimpleDrop, mit Als ZIP komprimieren, Umwandeln und Auf die Hälfte verkleinern', legenda: 'Die Aktionen von SimpleDrop, mit einem Rechtsklick.' })}`,
+    texto: `<p>Du ziehst an den Rand und lässt los. Sie öffnet sich auch per Kurzbefehl, in der Mitte des Bildschirms, mit Suche. Wenn du es einschaltest, behält sie auch, was du kopierst. Sie komprimiert, wandelt um, verkleinert Bilder und trennt deine Projekte. Deine Dateien verlassen den Mac nicht.</p>${captura({ idioma, nome: 'acoes', alt: 'Das Aktionsmenü von SimpleDrop, mit Als ZIP komprimieren, Umwandeln und Auf die Hälfte verkleinern', legenda: 'Die Aktionen von SimpleDrop, mit einem Rechtsklick.' })}`,
     cuidado: 'Sie hat keine App fürs iPhone, kein Teilen per Link und keine Automatisierung. Sie ist neu, vom Januar 2027, und vorerst nur für den Mac.',
     fatos: [`${precos.simpledrop}, einmalig, bis zu 3 Macs`, '7 Tage Testphase', 'macOS 12 oder neuer'],
-    site: '<a href="/simpledrop/">Seite von SimpleDrop (auf Englisch)</a>'
+    site: `<a href="${produto.endereco}">Seite von SimpleDrop</a>`
   })}</div>
 
 <h2>So wählst du gut</h2>
@@ -301,6 +307,8 @@ export const de = {
   regiao: 'de_DE',
   nome: 'Deutsch',
   base: '/de/simpledrop/artikel/',
+  paginaDoApp: produto.endereco,
+  produto,
   dataEscrita: '1. Januar 2027',
   interface: {
     pular: 'Zum Inhalt',
@@ -309,7 +317,7 @@ export const de = {
     trilha: 'Du bist hier',
     baixar: '7 Tage gratis testen',
     baixarCurto: 'Gratis testen',
-    conhecer: 'So funktioniert es (auf Englisch)',
+    conhecer: 'So funktioniert es',
     assinatura: 'Von <b>ADOMN SOFTWARE</b>, den Machern von SimpleDrop',
     conferido: 'Geprüft am',
     final: 'Dein Mac kann eine Tasche haben.',
@@ -325,5 +333,5 @@ export const de = {
     h1: 'Artikel',
     chamada: 'Kurze Anleitungen für Dateien am Mac. Geschrieben von den Machern von SimpleDrop.'
   },
-  artigos: [artigoPastas, artigoComparacao, artigoAlternativas]
+  artigos: [artigoPastas, artigoMover, artigoHistorico, artigoComparacao, artigoAlternativas]
 }

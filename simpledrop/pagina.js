@@ -1,6 +1,6 @@
 const ESPERA_DO_PASSEIO = 1100
 const CURVA_DO_CURSOR = 'cubic-bezier(0.45, 0.05, 0.25, 1)'
-const FILMES = { pt: 'demo-pt', en: 'demo-en', es: 'demo-en' }
+const FILMES = { pt: 'demo-pt', en: 'demo-en', es: 'demo-en', fr: 'demo-en', de: 'demo-en' }
 const MAIS_COISAS_NO_FINAL = 7
 
 const filme = document.querySelector('[data-filme]')
@@ -13,12 +13,10 @@ function esperar(duracao) {
   return new Promise((resolver) => setTimeout(resolver, duracao))
 }
 
-function trocarFilme() {
+function prepararFilme() {
   const nome = FILMES[idiomaDaPagina()]
-  const endereco = `media/${nome}.mp4`
-  if (filme.getAttribute('src') === endereco) return
-  filme.src = endereco
-  filme.poster = `media/${nome}.jpg`
+  filme.src = `/simpledrop/media/${nome}.mp4`
+  filme.poster = `/simpledrop/media/${nome}.jpg`
   filme.setAttribute('aria-label', textoDoBolso('filme'))
 }
 
@@ -36,7 +34,7 @@ function fraseDoFinal(total) {
 
 function iconeDoFinal() {
   const icone = document.createElement('img')
-  icone.src = '../assets/simpledrop-icon.png'
+  icone.src = '/assets/simpledrop-icon.png'
   icone.alt = ''
   icone.className = 'final-icone'
   return icone
@@ -87,17 +85,13 @@ async function passear() {
   await guardarVoando(fantasma, 'praia')
 }
 
-function aoTrocarIdioma() {
-  trocarFilme()
-  pintarFinal()
-}
-
 async function comecar() {
   await esperar(ESPERA_DO_PASSEIO)
   passear()
 }
 
-document.addEventListener('idioma', aoTrocarIdioma)
 document.addEventListener('bolso', pintarFinal)
 new IntersectionObserver(tocarQuandoVisivel, { threshold: 0.4 }).observe(filme)
+prepararFilme()
+pintarFinal()
 comecar()
